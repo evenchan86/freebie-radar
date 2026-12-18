@@ -26,6 +26,7 @@ workflow 把 `index.html` 强推到 `gh-pages` 分支的单提交，Pages 从该
 ## 本地复跑
 
 ```bash
+mkdir -p /tmp/wl-cloud/data
 WL_DATA=/tmp/wl-cloud/data python3 scripts/fetch_sources.py
 WL_DATA=/tmp/wl-cloud/data WL_OUT=/tmp/wl-cloud/index.html WL_FALLBACK= python3 scripts/build_digest.py
 ```
