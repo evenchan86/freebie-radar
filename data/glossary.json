@@ -3023,5 +3023,1654 @@
   "fits": "测试、分析",
   "caution": null,
   "confidence": "high"
+ },
+ "freequota:growthbook": {
+  "what": "开源功能开关与 A/B 实验平台",
+  "how": [
+   "注册 growthbook.io（云 Starter 免费 3 用户）",
+   "或自托管开源版（用户数不限）",
+   "建 flag 与实验，代码接 SDK 读取"
+  ],
+  "fits": "测试、分析",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:formspree": {
+  "what": "静态网站的表单后端，收提交发邮件",
+  "how": [
+   "注册 formspree.io",
+   "建表单拿 endpoint",
+   "把 form action 指向它"
+  ],
+  "fits": "表单、邮件",
+  "caution": "免费 50 提交/月，无 API/自动回复",
+  "confidence": "high"
+ },
+ "freequota:web3forms": {
+  "what": "联系表单 endpoint，提交发邮件通知",
+  "how": [
+   "注册 web3forms.com 拿 access key",
+   "建表单",
+   "把 form 指向它的 endpoint"
+  ],
+  "fits": "表单、邮件",
+  "caution": "免费 250 提交/月，用满即停到次月",
+  "confidence": "high"
+ },
+ "freequota:alwaysdata": {
+  "what": "多语言托管平台，带邮箱与数据库",
+  "how": [
+   "注册 alwaysdata.com",
+   "建服务（Python/Node 等）",
+   "部署代码"
+  ],
+  "fits": "托管、邮件、数据库",
+  "caution": "Koyeb 替代品；免费 Starter 档曾对新用户关闭，注册前确认",
+  "confidence": "high"
+ },
+ "freequota:modal": {
+  "what": "Python 无服务器 CPU/GPU 计算平台",
+  "how": [
+   "注册 modal.com",
+   "pip 装 modal SDK",
+   "写函数部署运行"
+  ],
+  "fits": "托管、数据、智能体",
+  "caution": "额度仅覆盖计算；Model API token 另计",
+  "confidence": "high"
+ },
+ "freequota:northflank": {
+  "what": "容器平台，可跑在托管云或自有云",
+  "how": [
+   "注册 northflank.com",
+   "连仓库建服务",
+   "部署容器"
+  ],
+  "fits": "托管",
+  "caution": "需绑卡防滥用（即使免费档）",
+  "confidence": "high"
+ },
+ "freequota:replit": {
+  "what": "浏览器里用 AI 构建与发布应用",
+  "how": [
+   "注册 replit.com",
+   "建 Repl 选模板",
+   "在线写代码并 Deploy"
+  ],
+  "fits": "托管、智能体、效率",
+  "caution": "每日用量额度未公布固定数字",
+  "confidence": "high"
+ },
+ "freequota:leonardo-ai": {
+  "what": "AI 图像与视频生成",
+  "how": [
+   "注册 leonardo.ai",
+   "输入提示词",
+   "生成并下载"
+  ],
+  "fits": "图像",
+  "caution": "Remove.bg 替代品（独立站已关）",
+  "confidence": "high"
+ },
+ "freequota:mapbox": {
+  "what": "地图、地理编码、搜索与导航 API/SDK",
+  "how": [
+   "注册 mapbox.com 拿 token",
+   "按文档调对应 API",
+   "前端接 SDK"
+  ],
+  "fits": "地图、数据",
+  "caution": "完整免费档需绑卡；按量付费超额度",
+  "confidence": "high"
+ },
+ "freequota:maptiler": {
+  "what": "托管矢量/栅格地图与地理编码",
+  "how": [
+   "注册 maptiler.com 拿 key",
+   "按文档调地图/地理编码 API",
+   "前端接 SDK"
+  ],
+  "fits": "地图、数据",
+  "caution": "仅测试/个人/非商业用途",
+  "confidence": "high"
+ },
+ "freequota:openrouteservice": {
+  "what": "OpenStreetMap 路由、等时圈、矩阵与地理编码 API",
+  "how": [
+   "注册 openrouteservice.org 拿 key",
+   "按文档调路由/等时圈 API",
+   "取回结果"
+  ],
+  "fits": "地图、数据",
+  "caution": "人道主义项目可申请更高免费配额",
+  "confidence": "high"
+ },
+ "freequota:axiom": {
+  "what": "日志与事件数据平台，APL 查询",
+  "how": [
+   "注册 axiom.co",
+   "建 dataset 接入日志",
+   "用 APL 查询"
+  ],
+  "fits": "监控、数据、分析",
+  "caution": "官方标永久免费，无需信用卡",
+  "confidence": "high"
+ },
+ "freequota:grafana-cloud": {
+  "what": "托管 Grafana 指标、日志、追踪与仪表盘",
+  "how": [
+   "注册 grafana.com",
+   "建 stack",
+   "接数据源看仪表盘"
+  ],
+  "fits": "监控、分析、数据",
+  "caution": "官方标 always $0 / free-forever，无需信用卡",
+  "confidence": "high"
+ },
+ "freequota:langfuse-cloud": {
+  "what": "LLM 追踪、评估与提示词管理",
+  "how": [
+   "注册 langfuse.com",
+   "建项目接 SDK",
+   "看追踪与评估"
+  ],
+  "fits": "监控、智能体、分析",
+  "caution": "Hobby 档无按量超费；升级需付费",
+  "confidence": "high"
+ },
+ "freequota:weights-and-biases": {
+  "what": "ML 实验追踪与 LLM 追踪",
+  "how": [
+   "注册 wandb.ai",
+   "接 SDK 记录实验",
+   "看面板对比"
+  ],
+  "fits": "监控、数据、智能体",
+  "caution": "现经 CoreWeave Forge 销售，定价页或有变动",
+  "confidence": "high"
+ },
+ "freequota:ocr-space": {
+  "what": "OCR API 与在线文字识别",
+  "how": [
+   "注册 ocr.space 拿 key",
+   "上传图片或调 API",
+   "取回识别文本"
+  ],
+  "fits": "数据",
+  "caution": "免费 API 的可搜索 PDF 带水印",
+  "confidence": "high"
+ },
+ "freequota:inngest": {
+  "what": "持久化后台任务与工作流编排",
+  "how": [
+   "注册 inngest.com",
+   "接 SDK 定义函数",
+   "触发运行看日志"
+  ],
+  "fits": "队列、自动化、智能体",
+  "caution": "免费档无需信用卡，无计量超费",
+  "confidence": "high"
+ },
+ "freequota:trigger-dev": {
+  "what": "持久化 TypeScript 后台任务与 AI agent",
+  "how": [
+   "注册 trigger.dev",
+   "接 SDK 定义任务",
+   "部署运行"
+  ],
+  "fits": "队列、自动化、智能体",
+  "caution": "官方定价页未标明是否需卡",
+  "confidence": "high"
+ },
+ "freequota:cal-com": {
+  "what": "开源排班基础设施与预约页面",
+  "how": [
+   "注册 cal.com",
+   "建事件类型",
+   "分享预约链接"
+  ],
+  "fits": "调度、效率、会议",
+  "caution": "团队功能（轮询/集体/路由）需付费",
+  "confidence": "high"
+ },
+ "freequota:calendly": {
+  "what": "排班自动化与预约页面",
+  "how": [
+   "注册 calendly.com",
+   "设置可预约时段",
+   "分享链接"
+  ],
+  "fits": "调度、效率、会议",
+  "caution": "免费无提醒/收款/集体事件",
+  "confidence": "high"
+ },
+ "freequota:apify": {
+  "what": "网页抓取与自动化 Actor 平台",
+  "how": [
+   "注册 apify.com",
+   "选 Actor 运行",
+   "取回数据"
+  ],
+  "fits": "数据",
+  "caution": "未用 $5 不结转；额度用尽运行暂停",
+  "confidence": "high"
+ },
+ "freequota:browserless": {
+  "what": "托管无头浏览器（Puppeteer/Playwright）",
+  "how": [
+   "注册 browserless.com",
+   "拿连接 URL",
+   "代码里连浏览器"
+  ],
+  "fits": "数据",
+  "caution": "单位用尽暂停到次月",
+  "confidence": "high"
+ },
+ "freequota:doppler": {
+  "what": "密钥与配置管理",
+  "how": [
+   "注册 doppler.com",
+   "建项目存 secret",
+   "在 CI/运行时注入"
+  ],
+  "fits": "安全、自动化",
+  "caution": "定价页未标明是否需卡",
+  "confidence": "high"
+ },
+ "freequota:infisical": {
+  "what": "开源密钥管理",
+  "how": [
+   "注册 infisical.com 或自托管",
+   "建项目存 secret",
+   "接 SDK/CLI 注入"
+  ],
+  "fits": "安全、自动化",
+  "caution": "免费无 RBAC/SAML SSO/版本轮换",
+  "confidence": "high"
+ },
+ "freequota:snyk": {
+  "what": "代码、依赖、容器与 IaC 安全扫描",
+  "how": [
+   "注册 snyk.io",
+   "连仓库或本地跑扫描",
+   "按报告修复"
+  ],
+  "fits": "安全、测试、CI",
+  "caution": "限额内免费；是否需卡未标明",
+  "confidence": "high"
+ },
+ "freequota:sonarqube-cloud": {
+  "what": "代码质量与安全分析（原 SonarCloud）",
+  "how": [
+   "注册 sonarqube.io",
+   "连仓库分析",
+   "看质量门禁"
+  ],
+  "fits": "安全、测试、CI",
+  "caution": "开源项目另有 SonarQube for OSS 计划",
+  "confidence": "high"
+ },
+ "freequota:twilio": {
+  "what": "短信、语音与消息 API（仅试用）",
+  "how": [
+   "注册 twilio.com",
+   "领试用额度",
+   "调 SMS/Voice API"
+  ],
+  "fits": "语音、实时、自动化、支持",
+  "caution": "是试用不是免费档；注册无需信用卡",
+  "confidence": "high"
+ },
+ "freequota:backblaze-b2": {
+  "what": "S3 兼容对象存储",
+  "how": [
+   "注册 backblaze.com",
+   "建 bucket 拿 key",
+   "用 S3 API 上传"
+  ],
+  "fits": "存储",
+  "caution": "超 10GB 按 $6.95/TB/月计",
+  "confidence": "high"
+ },
+ "freequota:chromatic": {
+  "what": "Storybook 视觉测试与 UI 审查",
+  "how": [
+   "注册 chromatic.com",
+   "连 Storybook",
+   "审查快照"
+  ],
+  "fits": "测试、设计、CI",
+  "caution": "月快照额度用尽即暂停",
+  "confidence": "high"
+ },
+ "freequota:codecov": {
+  "what": "代码覆盖率报告与 PR 反馈",
+  "how": [
+   "注册 codecov.io",
+   "连仓库传覆盖率",
+   "看 PR 评论"
+  ],
+  "fits": "测试、CI、分析",
+  "caution": "开源无限上传；私有项目有限额",
+  "confidence": "high"
+ },
+ "freequota:deepl-api-developer": {
+  "what": "DeepL 翻译 API",
+  "how": [
+   "注册 deepl.com 拿 key",
+   "base_url 按 DeepL API 文档",
+   "调翻译端点"
+  ],
+  "fits": "翻译",
+  "caution": "替代 DeepL API Free（官方帮助中心称已调整）",
+  "confidence": "high"
+ },
+ "freequota:better-stack": {
+  "what": "可用性监控、心跳、状态页与事件管理",
+  "how": [
+   "注册 betterstack.com",
+   "加监控目标",
+   "配告警与状态页"
+  ],
+  "fits": "监控、支持",
+  "caution": "官方页未标明是否需卡与到期",
+  "confidence": "high"
+ },
+ "freequota:uptimerobot": {
+  "what": "可用性监控与状态页",
+  "how": [
+   "注册 uptimerobot.com",
+   "加监控 URL",
+   "配告警"
+  ],
+  "fits": "监控",
+  "caution": "官方称无需信用卡",
+  "confidence": "high"
+ },
+ "freequota:daily": {
+  "what": "视频/音频通话 API（Video SDK）",
+  "how": [
+   "注册 daily.co",
+   "建项目拿 key",
+   "前端接 Video SDK"
+  ],
+  "fits": "会议、视频、实时",
+  "caution": "录制/串流/转写单独计费",
+  "confidence": "high"
+ },
+ "freequota:livekit": {
+  "what": "WebRTC 语音视频与 AI agent",
+  "how": [
+   "注册 livekit.com",
+   "建项目",
+   "接 SDK 建房"
+  ],
+  "fits": "会议、视频、实时、智能体、语音",
+  "caution": "Build 档硬上限不超费；是否需卡未标明",
+  "confidence": "high"
+ },
+ "freequota:make": {
+  "what": "可视化无代码工作流自动化",
+  "how": [
+   "注册 make.com",
+   "建场景连应用",
+   "运行自动化"
+  ],
+  "fits": "自动化、效率、智能体",
+  "caution": "官方称无需信用卡、无超费",
+  "confidence": "high"
+ },
+ "freequota:zapier": {
+  "what": "无代码连接各 Web 应用的自动化",
+  "how": [
+   "注册 zapier.com",
+   "建 Zaps 连触发与动作",
+   "发布运行"
+  ],
+  "fits": "自动化、效率、智能体",
+  "caution": "Pipedream 替代品（其 Free 已下架）",
+  "confidence": "high"
+ },
+ "freequota:fal-ai": {
+  "what": "按量付费的图像/视频/音频模型 API",
+  "how": [
+   "注册 fal.ai",
+   "拿 key 调模型 API",
+   "按生成付费"
+  ],
+  "fits": "图像",
+  "caution": "免费生成在 fal Agent 网页 UI，不在 API",
+  "confidence": "high"
+ },
+ "freequota:hailuo-minimax": {
+  "what": "MiniMax 消费级 AI 视频生成",
+  "how": [
+   "注册 hailuoai.com",
+   "输入提示词",
+   "生成视频"
+  ],
+  "fits": "视频",
+  "caution": "消费网页应用非 API；每账号一份欢迎额度",
+  "confidence": "high"
+ },
+ "freequota:udio": {
+  "what": "AI 音乐生成（带人声完整歌曲）",
+  "how": [
+   "注册 udio.com",
+   "输入描述",
+   "生成歌曲"
+  ],
+  "fits": "音乐",
+  "caution": "消费网页/应用免费档，非 API；下载受限",
+  "confidence": "high"
+ },
+ "freequota:runware": {
+  "what": "按生成付费的图像/视频/音频/文本模型 API",
+  "how": [
+   "注册 runware.com",
+   "拿 key 调 API",
+   "按生成付费"
+  ],
+  "fits": "图像",
+  "caution": "一次性试用额度；仅企业邮箱注册",
+  "confidence": "high"
+ },
+ "freequota:baseten": {
+  "what": "无服务器 GPU 推理与模型部署",
+  "how": [
+   "注册 baseten.com",
+   "部署模型",
+   "调端点"
+  ],
+  "fits": "托管、数据、智能体",
+  "caution": "起步额度无需信用卡即可花费",
+  "confidence": "high"
+ },
+ "freequota:io-net": {
+  "what": "去中心化 GPU 云与 IO Intelligence API",
+  "how": [
+   "注册 io.net",
+   "选资源",
+   "部署或调用"
+  ],
+  "fits": "托管、数据、智能体",
+  "caution": "文档对 Standard 档条款描述不一致",
+  "confidence": "high"
+ },
+ "freequota:akash-network": {
+  "what": "去中心化云计算市场",
+  "how": [
+   "注册 akash.network",
+   "部署应用",
+   "竞价租用"
+  ],
+  "fits": "托管、数据、智能体",
+  "caution": "官方页对试用是否需卡描述冲突",
+  "confidence": "high"
+ },
+ "freequota:firecrawl": {
+  "what": "面向 LLM 的网页抓取、爬取与搜索 API",
+  "how": [
+   "注册 firecrawl.dev",
+   "拿 key 调 scrape/crawl API",
+   "取回 Markdown"
+  ],
+  "fits": "数据",
+  "caution": "无需信用卡",
+  "confidence": "high"
+ },
+ "freequota:browserbase": {
+  "what": "面向 AI agent 的无头浏览器基础设施",
+  "how": [
+   "注册 browserbase.com",
+   "拿 key 建会话",
+   "代码里连浏览器"
+  ],
+  "fits": "数据",
+  "caution": "官方文档称无需信用卡",
+  "confidence": "high"
+ },
+ "freequota:steel-dev": {
+  "what": "面向 AI agent 的开源浏览器 API",
+  "how": [
+   "注册 steel.dev 或自托管",
+   "拿 key 建会话",
+   "连浏览器"
+  ],
+  "fits": "数据",
+  "caution": "代理/CAPTCHA/隐身需认证账户",
+  "confidence": "high"
+ },
+ "freequota:e2b": {
+  "what": "AI 生成代码的安全云沙箱",
+  "how": [
+   "注册 e2b.dev",
+   "拿 key 建沙箱",
+   "在沙箱里跑代码"
+  ],
+  "fits": "托管、智能体、安全",
+  "caution": "部分账户被要求 $5 绑卡验证",
+  "confidence": "high"
+ },
+ "freequota:daytona": {
+  "what": "面向 AI agent 的弹性沙箱基础设施",
+  "how": [
+   "注册 daytona.io",
+   "拿 key 建沙箱",
+   "跑代码"
+  ],
+  "fits": "托管、智能体、安全",
+  "caution": "实测报告 $100 无需卡 + 绑卡再 $100",
+  "confidence": "high"
+ },
+ "freequota:langsmith": {
+  "what": "LLM 可观测、追踪与评估",
+  "how": [
+   "注册 langsmith.ai",
+   "接 SDK 追踪",
+   "看面板"
+  ],
+  "fits": "监控、智能体、分析",
+  "caution": "无需信用卡；不付费有硬限制",
+  "confidence": "high"
+ },
+ "freequota:helicone": {
+  "what": "LLM 可观测与 AI 网关",
+  "how": [
+   "注册 helicone.ai",
+   "接网关或 SDK",
+   "看追踪"
+  ],
+  "fits": "监控、智能体、分析",
+  "caution": "2026-03 被 Mintlify 收购后曾维护模式，状态需确认",
+  "confidence": "high"
+ },
+ "freequota:portkey": {
+  "what": "AI 网关：路由、护栏、可观测",
+  "how": [
+   "注册 portkey.ai",
+   "配路由与护栏",
+   "接 SDK"
+  ],
+  "fits": "监控、智能体、安全",
+  "caution": "2026-05 被 Palo Alto Networks 收购，定价或有变",
+  "confidence": "high"
+ },
+ "freequota:microsoft-copilot-app": {
+  "what": "微软 AI 助手（网页/Windows/Edge）",
+  "how": [
+   "登录微软账号打开 copilot.microsoft.com",
+   "直接对话",
+   "Windows/Edge 内置入口"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": "Office 应用内 Copilot 需 Microsoft 365",
+  "confidence": "high"
+ },
+ "freequota:perplexity-app": {
+  "what": "带引用来源的 AI 答案引擎",
+  "how": [
+   "注册 perplexity.ai",
+   "提问",
+   "看带引用的答案"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:character-ai-app": {
+  "what": "与 AI 角色聊天",
+  "how": [
+   "注册 character.ai",
+   "选角色对话",
+   "或自建角色"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": "高级聊天样式付费",
+  "confidence": "high"
+ },
+ "freequota:pi-app": {
+  "what": "Inflection 个人对话 AI",
+  "how": [
+   "注册 pi.ai",
+   "直接对话"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": "官方页未公布价格或限额",
+  "confidence": "low"
+ },
+ "freequota:rytr": {
+  "what": "低价 AI 写作助手",
+  "how": [
+   "注册 rytr.me",
+   "选模板输入要点",
+   "生成文案"
+  ],
+  "fits": "写作",
+  "caution": "2026-12 页面下架了 $9 Lite 档，定价待核实",
+  "confidence": "high"
+ },
+ "freequota:hyperwrite": {
+  "what": "浏览器写作助手（TypeAhead 自动补全）",
+  "how": [
+   "注册 hyperwrite.com",
+   "装浏览器扩展",
+   "写作时自动补全"
+  ],
+  "fits": "写作",
+  "caution": "高级版 $19.99/月（年付 $16/月）",
+  "confidence": "high"
+ },
+ "freequota:wordtune": {
+  "what": "AI21 Labs 的改写与语法助手",
+  "how": [
+   "注册 wordtune.com",
+   "粘贴文本",
+   "选改写风格"
+  ],
+  "fits": "写作",
+  "caution": "Advanced $13.99/月（月付）",
+  "confidence": "high"
+ },
+ "freequota:invideo": {
+  "what": "提示词生成视频 + 时间线编辑器",
+  "how": [
+   "注册 invideo.ai",
+   "输入提示词",
+   "在编辑器里调整"
+  ],
+  "fits": "视频",
+  "caution": "定价页未列 Free 档，免费额度待核实",
+  "confidence": "high"
+ },
+ "freequota:fliki": {
+  "what": "文字转视频与 AI 配音",
+  "how": [
+   "注册 fliki.ai",
+   "输入脚本",
+   "生成视频/配音"
+  ],
+  "fits": "视频",
+  "caution": "Standard $28/月（180 credits/月）",
+  "confidence": "high"
+ },
+ "freequota:colossyan": {
+  "what": "数字人培训视频（SCORM 导出）",
+  "how": [
+   "注册 colossyan.com",
+   "选数字人与模板",
+   "生成视频"
+  ],
+  "fits": "视频",
+  "caution": "Professional $89/月（月付）",
+  "confidence": "high"
+ },
+ "freequota:steve-ai": {
+  "what": "Animaker 的动画与生成式视频制作",
+  "how": [
+   "注册 steve.ai",
+   "选模板",
+   "生成动画视频"
+  ],
+  "fits": "视频",
+  "caution": "官方页对免费额度描述冲突，待核实",
+  "confidence": "high"
+ },
+ "freequota:wisecut": {
+  "what": "AI 剪辑：去静音加字幕",
+  "how": [
+   "注册 wisecut.io",
+   "上传视频",
+   "自动剪辑加字幕"
+  ],
+  "fits": "视频",
+  "caution": "2026 免费额度减半（原 60 分钟/月）",
+  "confidence": "high"
+ },
+ "freequota:mubert": {
+  "what": "AI 背景音乐生成与授权",
+  "how": [
+   "注册 mubert.com",
+   "输入描述",
+   "生成音乐"
+  ],
+  "fits": "音乐、语音",
+  "caution": "Creator 档非商用；商用需更高档",
+  "confidence": "high"
+ },
+ "freequota:soundraw": {
+  "what": "AI 器乐曲生成",
+  "how": [
+   "注册 soundraw.io",
+   "选风格",
+   "生成器乐"
+  ],
+  "fits": "音乐、语音",
+  "caution": "2026-12 定价页描述冲突，待核实",
+  "confidence": "high"
+ },
+ "freequota:aiva": {
+  "what": "AI 音乐创作（MIDI 导出）",
+  "how": [
+   "注册 aiva.ai",
+   "选风格",
+   "生成并导出 MIDI"
+  ],
+  "fits": "音乐、语音",
+  "caution": "欧元定价另加 VAT；Standard €15/月",
+  "confidence": "high"
+ },
+ "freequota:beatoven": {
+  "what": "AI 背景音乐与音效",
+  "how": [
+   "注册 beatoven.ai",
+   "输入描述",
+   "生成音乐/音效"
+  ],
+  "fits": "音乐、语音",
+  "caution": "Creator $10/月或 $100/年（含 30 下载）",
+  "confidence": "high"
+ },
+ "freequota:adobe-podcast": {
+  "what": "Adobe Podcast：语音增强与播客工作室",
+  "how": [
+   "注册 podcast.adobe.com",
+   "上传录音",
+   "Enhance Speech 清理"
+  ],
+  "fits": "语音、效率",
+  "caution": "独立 Premium 已于 2026-08-30 结束",
+  "confidence": "high"
+ },
+ "freequota:naturalreader": {
+  "what": "文档与网页的文字转语音阅读器",
+  "how": [
+   "注册 naturalreader.com",
+   "粘贴文本或导入文档",
+   "听朗读"
+  ],
+  "fits": "语音、学习",
+  "caution": "Lite $13.90/月（月付）",
+  "confidence": "high"
+ },
+ "freequota:slidesai": {
+  "what": "Google Slides/PowerPoint/网页的 AI 演示",
+  "how": [
+   "注册 slidesai.io",
+   "在 Slides 里装扩展",
+   "输入主题生成"
+  ],
+  "fits": "演示、设计",
+  "caution": "Pro $12/用户/月（2500 credits/月）",
+  "confidence": "high"
+ },
+ "freequota:pitch": {
+  "what": "协作演示工作区（AI Agent）",
+  "how": [
+   "注册 pitch.com",
+   "建演示",
+   "用 AI Agent 辅助"
+  ],
+  "fits": "演示、设计",
+  "caution": "Plus $15/席位/月（月付）",
+  "confidence": "high"
+ },
+ "freequota:prezi": {
+  "what": "缩放式演示（Prezi AI）",
+  "how": [
+   "注册 prezi.com",
+   "建演示",
+   "用 Prezi AI 生成"
+  ],
+  "fits": "演示、设计",
+  "caution": "Standard $9/月（年付，500 AI credits/月）",
+  "confidence": "high"
+ },
+ "freequota:kittl": {
+  "what": "AI 设计工具：logo、周边与社交图",
+  "how": [
+   "注册 kittl.com",
+   "选模板",
+   "AI 生成并编辑"
+  ],
+  "fits": "设计、图像",
+  "caution": "2026-09~11 检查 Pro 价 $19/$14；12 月待核实",
+  "confidence": "high"
+ },
+ "freequota:khroma": {
+  "what": "AI 配色板生成（按你的喜好训练）",
+  "how": [
+   "注册 khroma.ai",
+   "标注喜好",
+   "生成配色板"
+  ],
+  "fits": "设计",
+  "caution": "无付费档；数据存浏览器本地",
+  "confidence": "high"
+ },
+ "freequota:uizard": {
+  "what": "AI UI 设计与线框图工具",
+  "how": [
+   "注册 uizard.io",
+   "描述需求",
+   "Autodesigner 生成"
+  ],
+  "fits": "设计",
+  "caution": "帮助页与定价页对免费生成数描述不一（2 vs 3/月）",
+  "confidence": "high"
+ },
+ "freequota:google-stitch": {
+  "what": "Google Labs 的 AI UI 设计生成器",
+  "how": [
+   "Google 账号登录 stitch.google.com",
+   "输入描述",
+   "生成 UI 设计"
+  ],
+  "fits": "设计",
+  "caution": "每日额度未公布稳定数字（报告约 400 credits/天）；已从 stitch.withgoogle.com 迁移",
+  "confidence": "high"
+ },
+ "freequota:relume": {
+  "what": "AI 站点地图、线框与网站构建",
+  "how": [
+   "注册 relume.so",
+   "生成站点地图",
+   "构建网站"
+  ],
+  "fits": "设计、托管",
+  "caution": "Pro AI 工作区报告 $18/月（月付）",
+  "confidence": "high"
+ },
+ "freequota:framer": {
+  "what": "AI 网站构建与发布平台",
+  "how": [
+   "注册 framer.com",
+   "选模板",
+   "AI 辅助构建并发布"
+  ],
+  "fits": "设计、托管",
+  "caution": "500 AI credits 是否含免费档，检查描述冲突",
+  "confidence": "high"
+ },
+ "freequota:webflow": {
+  "what": "可视化网站构建（Webflow AI）",
+  "how": [
+   "注册 webflow.com",
+   "可视化建站",
+   "发布"
+  ],
+  "fits": "设计、托管、CMS",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:durable": {
+  "what": "小企业的 AI 网站构建器",
+  "how": [
+   "注册 durable.co",
+   "输入业务信息",
+   "生成网站"
+  ],
+  "fits": "设计、托管、营销",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:10web": {
+  "what": "AI WordPress 网站构建与托管",
+  "how": [
+   "注册 10web.io",
+   "AI 生成 WordPress 站",
+   "托管发布"
+  ],
+  "fits": "设计、托管、CMS",
+  "caution": "2026-11 检查显示曾为试用档，待核实",
+  "confidence": "high"
+ },
+ "freequota:photoroom": {
+  "what": "AI 产品图编辑与去背景",
+  "how": [
+   "注册 photoroom.com",
+   "上传产品图",
+   "去背景/编辑"
+  ],
+  "fits": "图像",
+  "caution": "API 仅付费档；免费档为应用内",
+  "confidence": "high"
+ },
+ "freequota:pixelcut": {
+  "what": "AI 产品图编辑",
+  "how": [
+   "注册 pixelcut.pro",
+   "上传产品图",
+   "AI 编辑"
+  ],
+  "fits": "图像",
+  "caution": "另有开发者 API；免费消费档有限",
+  "confidence": "high"
+ },
+ "freequota:clipdrop": {
+  "what": "Jasper 旗下 AI 图像编辑工具集",
+  "how": [
+   "注册 clipdrop.co",
+   "选工具",
+   "编辑图像"
+  ],
+  "fits": "图像",
+  "caution": "Replace Background 是否免费，来源描述冲突",
+  "confidence": "high"
+ },
+ "freequota:fotor": {
+  "what": "AI 照片编辑与设计工具",
+  "how": [
+   "注册 fotor.com",
+   "上传照片",
+   "AI 编辑"
+  ],
+  "fits": "图像",
+  "caution": "免费额度数：测试冲突（9 credits 等），待核实",
+  "confidence": "high"
+ },
+ "freequota:picsart": {
+  "what": "照片/视频编辑器（AI 工具）",
+  "how": [
+   "注册 picsart.com",
+   "选模板",
+   "AI 编辑"
+  ],
+  "fits": "图像",
+  "caution": "免费 AI 额度数已从官网消失，待核实",
+  "confidence": "high"
+ },
+ "freequota:adobe-firefly": {
+  "what": "Adobe 生成式 AI：图像/视频/音频",
+  "how": [
+   "注册 firefly.adobe.com",
+   "输入提示词",
+   "生成"
+  ],
+  "fits": "图像",
+  "caution": "免费额度上限从公布数字改为动态，待核实",
+  "confidence": "high"
+ },
+ "freequota:nightcafe": {
+  "what": "AI 艺术生成（每日免费额度）",
+  "how": [
+   "注册 nightcafe.ai",
+   "输入提示词",
+   "生成艺术"
+  ],
+  "fits": "图像",
+  "caution": "最低档：帮助中心列 AI Beginner，待核实",
+  "confidence": "high"
+ },
+ "freequota:craiyon": {
+  "what": "免费 AI 图像生成（原 DALL-E mini）",
+  "how": [
+   "打开 craiyon.com",
+   "输入提示词",
+   "生成图像"
+  ],
+  "fits": "图像",
+  "caution": "是否需账户：首页/FAQ 描述不一，待核实",
+  "confidence": "high"
+ },
+ "freequota:remini": {
+  "what": "AI 照片增强应用",
+  "how": [
+   "注册/装 Remini",
+   "上传照片",
+   "AI 增强"
+  ],
+  "fits": "图像",
+  "caution": "无公开网页定价页；免费额度待核实",
+  "confidence": "high"
+ },
+ "freequota:lensa-ai": {
+  "what": "AI 照片编辑与 Magic Avatars 应用",
+  "how": [
+   "注册/装 Lensa",
+   "上传照片",
+   "生成头像/编辑"
+  ],
+  "fits": "图像",
+  "caution": "除周卡外无公开定价；免费额度待核实",
+  "confidence": "high"
+ },
+ "freequota:artbreeder": {
+  "what": "协作式 AI 图像混合与育种",
+  "how": [
+   "注册 artbreeder.com",
+   "上传或选图",
+   "混合/育种"
+  ],
+  "fits": "图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:semrush": {
+  "what": "SEO 与 AI 可见度营销平台",
+  "how": [
+   "注册 semrush.com",
+   "建项目",
+   "看 SEO 数据"
+  ],
+  "fits": "营销、分析、研究",
+  "caution": "另有 7 天付费试用；已被收购，功能或有变",
+  "confidence": "high"
+ },
+ "freequota:ahrefs": {
+  "what": "SEO 工具集（免费 Webmaster Tools）",
+  "how": [
+   "注册 ahrefs.com",
+   "建站点验证",
+   "看外链与排名"
+  ],
+  "fits": "营销、分析、研究",
+  "caution": "竞品/未验证站点研究需付费",
+  "confidence": "high"
+ },
+ "freequota:buffer": {
+  "what": "社交媒体排程（AI Assistant）",
+  "how": [
+   "注册 buffer.com",
+   "连社交账号",
+   "排程发布"
+  ],
+  "fits": "营销、调度",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:later": {
+  "what": "社交媒体排程与 link-in-bio 工具",
+  "how": [
+   "注册 later.com",
+   "连账号",
+   "排程发布"
+  ],
+  "fits": "营销、调度",
+  "caution": "免费发帖数上限待核实（Free 档实际有限）",
+  "confidence": "high"
+ },
+ "freequota:metricool": {
+  "what": "按品牌的社媒排程与分析",
+  "how": [
+   "注册 metricool.com",
+   "连账号",
+   "排程并看分析"
+  ],
+  "fits": "营销、调度、分析",
+  "caution": "跨帖每网络计一次；无免费试用",
+  "confidence": "high"
+ },
+ "freequota:shopify-sidekick": {
+  "what": "Shopify 电商平台（Sidekick AI 助手）",
+  "how": [
+   "注册 shopify.com",
+   "建店",
+   "用 Sidekick AI 助手"
+  ],
+  "fits": "电商、营销",
+  "caution": "2026 变化：Magic 并入 Sidekick，$5 Start 档",
+  "confidence": "high"
+ },
+ "freequota:wix-ai": {
+  "what": "AI 网站构建器（含电商档）",
+  "how": [
+   "注册 wix.com",
+   "AI 建站",
+   "发布"
+  ],
+  "fits": "电商、营销",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:copymonkey": {
+  "what": "AI 生成 Amazon listing 与产品描述",
+  "how": [
+   "注册 copymonkey.com",
+   "输入产品信息",
+   "生成 listing"
+  ],
+  "fits": "电商、营销",
+  "caution": "独立站已并入其他产品，状态待核实",
+  "confidence": "high"
+ },
+ "freequota:describely": {
+  "what": "AI 产品描述与目录内容",
+  "how": [
+   "注册 describely.com",
+   "输入产品",
+   "生成描述"
+  ],
+  "fits": "电商、营销",
+  "caution": "数据富化 $0.55/credit；图片处理另计",
+  "confidence": "high"
+ },
+ "freequota:fathom": {
+  "what": "AI 会议录制与摘要",
+  "how": [
+   "注册 fathom.video",
+   "连会议工具",
+   "自动录制与摘要"
+  ],
+  "fits": "效率、会议",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:tldv": {
+  "what": "AI 会议笔记与录制",
+  "how": [
+   "注册 tldv.io",
+   "连会议工具",
+   "自动笔记"
+  ],
+  "fits": "效率、会议",
+  "caution": "AI 笔记/查询有终身额度上限",
+  "confidence": "high"
+ },
+ "freequota:granola": {
+  "what": "会议 AI 记事本",
+  "how": [
+   "注册 granola.ai",
+   "开会时后台记录",
+   "生成笔记"
+  ],
+  "fits": "效率、会议",
+  "caution": "API 访问仅 Business 及以上",
+  "confidence": "high"
+ },
+ "freequota:reclaim-ai": {
+  "what": "AI 日历排程",
+  "how": [
+   "注册 reclaim.ai",
+   "连日历",
+   "AI 自动安排时间块"
+  ],
+  "fits": "效率、会议",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:todoist-ai": {
+  "what": "任务管理（AI 捕获）",
+  "how": [
+   "注册 todoist.com",
+   "建项目",
+   "AI 捕获任务"
+  ],
+  "fits": "效率、会议",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:clickup-ai": {
+  "what": "工作平台（ClickUp Brain AI）",
+  "how": [
+   "注册 clickup.com",
+   "建空间",
+   "用 Brain AI 辅助"
+  ],
+  "fits": "效率、会议",
+  "caution": "免费档有，但 AI 仅付费",
+  "confidence": "high"
+ },
+ "freequota:asana-ai": {
+  "what": "工作管理（Asana AI）",
+  "how": [
+   "注册 asana.com",
+   "建项目",
+   "用 AI 辅助"
+  ],
+  "fits": "效率、会议",
+  "caution": "AI Teammates/Studio credits 仅付费档",
+  "confidence": "high"
+ },
+ "freequota:monday-ai": {
+  "what": "工作 OS（monday AI）",
+  "how": [
+   "注册 monday.com",
+   "建 board",
+   "用 monday AI"
+  ],
+  "fits": "效率、会议",
+  "caution": "2026-05-06 起新付费客户需同购 AI seats",
+  "confidence": "high"
+ },
+ "freequota:rows": {
+  "what": "AI 电子表格",
+  "how": [
+   "注册 rows.com",
+   "导入数据",
+   "AI 辅助分析"
+  ],
+  "fits": "效率、会议",
+  "caution": "2026 并入 Superhuman，状态待核实",
+  "confidence": "high"
+ },
+ "freequota:julius-ai": {
+  "what": "与数据对话并出图表",
+  "how": [
+   "注册 julius.ai",
+   "上传数据",
+   "对话分析"
+  ],
+  "fits": "效率、会议",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:hex": {
+  "what": "AI 数据 notebook 与应用",
+  "how": [
+   "注册 hex.tech",
+   "建 notebook",
+   "AI 辅助分析"
+  ],
+  "fits": "效率、会议",
+  "caution": "14 天 Team 试用无需卡，到期降 Community",
+  "confidence": "high"
+ },
+ "freequota:crewai": {
+  "what": "多 agent 框架与平台",
+  "how": [
+   "注册 crewai.com",
+   "装框架或建项目",
+   "编排多 agent"
+  ],
+  "fits": "智能体、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:agentgpt": {
+  "what": "浏览器自主 agent（遗留）",
+  "how": [
+   "打开 agentgpt.com",
+   "配置任务",
+   "运行 agent"
+  ],
+  "fits": "智能体、自动化",
+  "caution": "已冻结/遗留：GitHub 仓库 2026-01-28 归档",
+  "confidence": "high"
+ },
+ "freequota:bardeen": {
+  "what": "浏览器自动化 agent",
+  "how": [
+   "注册 bardeen.ai",
+   "连浏览器",
+   "配置自动化"
+  ],
+  "fits": "智能体、自动化",
+  "caution": "2026-12 来源对付费入门档描述冲突（$10/月?）",
+  "confidence": "high"
+ },
+ "freequota:n8n-ai": {
+  "what": "工作流自动化（AI 节点）",
+  "how": [
+   "注册 n8n.cloud 或自托管",
+   "建工作流",
+   "接 AI 节点"
+  ],
+  "fits": "智能体、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:ifttt-ai": {
+  "what": "跨服务 Applets 与 AI 自动化",
+  "how": [
+   "注册 ifttt.com",
+   "建 Applet",
+   "连接服务"
+  ],
+  "fits": "智能体、自动化",
+  "caution": "2026-10 变化：所有档移除 Applet 数量上限",
+  "confidence": "high"
+ },
+ "freequota:tidio-lyro": {
+  "what": "商店与网站的 AI 客服 agent",
+  "how": [
+   "注册 tidio.com",
+   "建 Lyro agent",
+   "接入网站"
+  ],
+  "fits": "支持、对话",
+  "caution": "免费 Lyro 额度是一次性，非每月",
+  "confidence": "high"
+ },
+ "freequota:crisp-ai": {
+  "what": "客户消息（Hugo AI agent）",
+  "how": [
+   "注册 crisp.chat",
+   "建 Hugo agent",
+   "接入渠道"
+  ],
+  "fits": "支持、对话",
+  "caution": "14 天全功能试用无需卡；AI 额度有限",
+  "confidence": "high"
+ },
+ "freequota:voiceflow": {
+  "what": "聊天与语音 AI agent 构建器",
+  "how": [
+   "注册 voiceflow.com",
+   "建 agent",
+   "部署到渠道"
+  ],
+  "fits": "支持、对话",
+  "caution": "公开页：代理试用/企业询价，免费档待核实",
+  "confidence": "high"
+ },
+ "freequota:botpress": {
+  "what": "客服 AI agent 平台",
+  "how": [
+   "注册 botpress.com",
+   "建 agent",
+   "部署"
+  ],
+  "fits": "支持、对话",
+  "caution": "2026-05 定价把 AI 花费并入套餐",
+  "confidence": "high"
+ },
+ "freequota:akkio": {
+  "what": "AI 分析与预测建模",
+  "how": [
+   "注册 akkio.com",
+   "接数据",
+   "建预测模型"
+  ],
+  "fits": "数据",
+  "caution": "免费档限制官方仅定性描述",
+  "confidence": "high"
+ },
+ "freequota:monkeylearn": {
+  "what": "无代码文本分析",
+  "how": [
+   "注册 monkeylearn.com",
+   "建模型",
+   "分析文本"
+  ],
+  "fits": "数据",
+  "caution": "2026-11~12 部分来源称仅试用，待核实",
+  "confidence": "high"
+ },
+ "freequota:h2o-ai": {
+  "what": "开源 AutoML 与企业 AI 云",
+  "how": [
+   "注册 h2o.ai",
+   "用 H2O Flow/Driver",
+   "建模型"
+  ],
+  "fits": "数据",
+  "caution": "2026 末：MOJO/Hadoop/K8s/Spark 支持有调整",
+  "confidence": "high"
+ },
+ "freequota:khanmigo": {
+  "what": "Khan Academy AI 导师与教师助手",
+  "how": [
+   "注册 khanmigo.org",
+   "选课程",
+   "AI 辅导"
+  ],
+  "fits": "学习",
+  "caution": "Khan Academy 课程仍免费；Khanmigo 另收费",
+  "confidence": "high"
+ },
+ "freequota:duolingo": {
+  "what": "游戏化语言学习应用",
+  "how": [
+   "注册 duolingo.com",
+   "选语言",
+   "每日学习"
+  ],
+  "fits": "学习",
+  "caution": "Duolingo Max 停售：2026-11 起停售新 Max",
+  "confidence": "high"
+ },
+ "freequota:quizlet": {
+  "what": "抽认卡与 AI 学习工具",
+  "how": [
+   "注册 quizlet.com",
+   "建学习集",
+   "复习"
+  ],
+  "fits": "学习",
+  "caution": "年度 Plus 有 7 天试用；应用商店定价",
+  "confidence": "high"
+ },
+ "freequota:photomath": {
+  "what": "拍照数学求解（带步骤）",
+  "how": [
+   "注册/装 Photomath",
+   "拍照",
+   "看步骤"
+  ],
+  "fits": "学习",
+  "caution": "Plus 加动画教程与更深解释",
+  "confidence": "high"
+ },
+ "freequota:wolfram-alpha": {
+  "what": "计算知识引擎",
+  "how": [
+   "注册 wolframalpha.com",
+   "输入问题",
+   "看计算结果"
+  ],
+  "fits": "学习",
+  "caution": "分步解答/上传/下载需 Pro",
+  "confidence": "high"
+ },
+ "freequota:symbolab": {
+  "what": "分步数学求解",
+  "how": [
+   "注册 symbolab.com",
+   "输入题目",
+   "看步骤"
+  ],
+  "fits": "学习",
+  "caution": "无公开定价页；应用商店有周卡",
+  "confidence": "high"
+ },
+ "freequota:elicit": {
+  "what": "AI 文献综述助手",
+  "how": [
+   "注册 elicit.com",
+   "输入研究问题",
+   "看文献汇总"
+  ],
+  "fits": "学习、研究",
+  "caution": "学术与行业定价分档",
+  "confidence": "high"
+ },
+ "freequota:consensus": {
+  "what": "带引用的 AI 学术搜索",
+  "how": [
+   "注册 consensus.app",
+   "输入问题",
+   "看带引用结论"
+  ],
+  "fits": "学习、研究",
+  "caution": "免费含有限 API/MCP 试用",
+  "confidence": "high"
+ },
+ "freequota:semantic-scholar": {
+  "what": "Ai2 的免费学术搜索",
+  "how": [
+   "打开 semanticscholar.org",
+   "搜索论文",
+   "看摘要/引用"
+  ],
+  "fits": "学习、研究",
+  "caution": "无付费档公布",
+  "confidence": "high"
+ },
+ "freequota:researchrabbit": {
+  "what": "可视化引文网络发现",
+  "how": [
+   "注册 researchrabbit.com",
+   "输入种子论文",
+   "看引文网络"
+  ],
+  "fits": "学习、研究",
+  "caution": "2025 被 Litmaps 收购；部分功能迁移",
+  "confidence": "high"
+ },
+ "freequota:brainly": {
+  "what": "作业问答社区（AI 辅助）",
+  "how": [
+   "注册 brainly.com",
+   "提问",
+   "看解答"
+  ],
+  "fits": "学习",
+  "caution": "无公开定价页；价格来自应用商店",
+  "confidence": "high"
+ },
+ "freequota:anki": {
+  "what": "间隔重复抽认卡",
+  "how": [
+   "装 Anki（桌面/安卓免费）",
+   "建牌组",
+   "复习"
+  ],
+  "fits": "学习",
+  "caution": "仅官方 iOS 应用付费",
+  "confidence": "high"
+ },
+ "freequota:brilliant": {
+  "what": "互动数学、科学与编码课程",
+  "how": [
+   "注册 brilliant.org",
+   "选课",
+   "互动学习"
+  ],
+  "fits": "学习",
+  "caution": "节日/地区定价浮动；偶有试用",
+  "confidence": "high"
+ },
+ "freequota:google-translate": {
+  "what": "免费文本/语音/相机/文档翻译",
+  "how": [
+   "打开 translate.google.com",
+   "输入文本或上传文档",
+   "取回译文"
+  ],
+  "fits": "翻译",
+  "caution": "消费应用免费；Cloud Translation API 另付费",
+  "confidence": "high"
+ },
+ "freequota:microsoft-translator": {
+  "what": "微软翻译应用与服务",
+  "how": [
+   "打开/装 Microsoft Translator",
+   "输入文本",
+   "取回译文"
+  ],
+  "fits": "翻译",
+  "caution": "Azure AI Translator API 另付费",
+  "confidence": "high"
+ },
+ "freequota:lingvanex": {
+  "what": "带离线包的翻译器",
+  "how": [
+   "注册 lingvanex.com",
+   "输入文本",
+   "翻译"
+  ],
+  "fits": "翻译",
+  "caution": "付费价随平台浮动（$5.99-$6.99/月?）",
+  "confidence": "high"
+ },
+ "freequota:yandex-translate": {
+  "what": "免费翻译器（词典详情）",
+  "how": [
+   "打开 translate.yandex.com",
+   "输入文本",
+   "取回译文"
+  ],
+  "fits": "翻译",
+  "caution": "开发者付费 API 另计",
+  "confidence": "high"
+ },
+ "freequota:papago": {
+  "what": "Naver 翻译（韩/日/中强项）",
+  "how": [
+   "打开/装 Papago",
+   "输入文本",
+   "翻译"
+  ],
+  "fits": "翻译",
+  "caution": "应用报告为免费无内购",
+  "confidence": "high"
+ },
+ "freequota:teal": {
+  "what": "求职追踪与 AI 简历构建",
+  "how": [
+   "注册 tealhq.com",
+   "建追踪",
+   "AI 改简历"
+  ],
+  "fits": "求职、写作",
+  "caution": "免费 AI credits 是一次性，非每月",
+  "confidence": "high"
+ },
+ "freequota:kickresume": {
+  "what": "简历与求职信构建器",
+  "how": [
+   "注册 kickresume.com",
+   "选模板",
+   "AI 生成"
+  ],
+  "fits": "求职、写作",
+  "caution": "学生/教师可验证领免费 Premium",
+  "confidence": "high"
+ },
+ "freequota:rezi": {
+  "what": "ATS 导向的 AI 简历构建",
+  "how": [
+   "注册 rezi.ai",
+   "填经历",
+   "AI 优化"
+  ],
+  "fits": "求职、写作",
+  "caution": "Lifetime 档为一次性买断",
+  "confidence": "high"
+ },
+ "freequota:jobscan": {
+  "what": "简历与 JD 匹配分析",
+  "how": [
+   "注册 jobscan.com",
+   "上传简历与 JD",
+   "看匹配度"
+  ],
+  "fits": "求职、数据",
+  "caution": "仅季度档 7 天试用且需卡",
+  "confidence": "high"
+ },
+ "freequota:resume-io": {
+  "what": "引导式简历构建",
+  "how": [
+   "注册 resume.io",
+   "按引导填",
+   "生成简历"
+  ],
+  "fits": "求职、写作",
+  "caution": "试用需卡且每 4 周自动续费",
+  "confidence": "high"
+ },
+ "freequota:ramp": {
+  "what": "企业卡与支出管理（AI）",
+  "how": [
+   "注册 ramp.com",
+   "建账户",
+   "用 AI 辅助支出管理"
+  ],
+  "fits": "金融",
+  "caution": "Plus 有 30 天试用；需企业资格",
+  "confidence": "high"
+ },
+ "freequota:quickbooks-online": {
+  "what": "小企业会计（Intuit Intelligence AI）",
+  "how": [
+   "注册 QuickBooks Online",
+   "建账套",
+   "AI 辅助记账"
+  ],
+  "fits": "金融",
+  "caution": "付费档另有 30 天试用；促销浮动",
+  "confidence": "high"
  }
 }
