@@ -21,7 +21,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.environ.get('WL_DATA', HERE)
 import sys
 
-CURL = ['curl', '-sSL', '--max-time', '60']
+import sys
+
+CURL = ['curl', '-fsSL', '--retry', '3', '--retry-delay', '2', '--connect-timeout', '20',
+        '--max-time', '60', '-H', 'Accept: application/vnd.github+json',
+        '-H', f'User-Agent: freebie-radar/{sys.version_info.major}.{sys.version_info.minor}']
 
 SOURCES = [
     # (输出路径, URL, 额外 curl 参数)
@@ -37,6 +41,7 @@ SOURCES = [
 
 
 def fetch(out, url, extra):
+    os.makedirs(DATA, exist_ok=True)
     r = subprocess.run(CURL + extra + [url, '-o', out, '-w', '%{http_code}'],
                        capture_output=True, text=True)
     code = r.stdout.strip()
