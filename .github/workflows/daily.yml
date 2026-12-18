@@ -1,0 +1,42 @@
+name: Daily freebie digest
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch sources
+        run: python3 scripts/fetch_sources.py
+        env:
+          WL_DATA: ${{ github.workspace }}/build
+      - name: Build digest
+        run: python3 scripts/build_digest.py
+        env:
+          WL_DATA: ${{ github.workspace }}/build
+          WL_OUT: ${{ github.workspace }}/index.html
+          WL_FALLBACK: ''
+      - name: Publish to gh-pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp index.html /tmp/wl-index.html
+          git checkout --orphan gh-pages-tmp
+          git rm -rf --quiet . || true
+          cp /tmp/wl-index.html index.html
+          git add -f index.html
+          git commit -q -m "Daily digest $(date -u +%Y-%m-%d)"
+          git push -f origin HEAD:gh-pages

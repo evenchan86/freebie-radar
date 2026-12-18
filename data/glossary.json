@@ -1,0 +1,3027 @@
+{
+ "ffd:https://aistudio.google.com/": {
+  "what": "Google AI Studio：免费用 Gemini/Gemma 模型的网页工作台",
+  "how": [
+   "打开 aistudio.google.com 登录 Google 账号",
+   "选模型（如 Gemini 3.5 Flash）直接对话",
+   "要 API 就点 Get API key 生成"
+  ],
+  "fits": "对话、写代码、通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://azure.microsoft.com/services/devops/": {
+  "what": "Azure DevOps：微软的代码托管与 CI/CD 平台",
+  "how": [
+   "注册 azure.microsoft.com 账号",
+   "新建项目即可建私有 Git 仓库",
+   "在 Pipelines 里配置 CI/CD"
+  ],
+  "fits": "代码托管、CI/CD",
+  "caution": "免费 5 活跃用户",
+  "confidence": "high"
+ },
+ "ffd:https://about.gitlab.com/": {
+  "what": "GitLab：Git 仓库托管 + CI/CD + 代码审查",
+  "how": [
+   "注册 gitlab.com",
+   "建项目即可推送代码",
+   "用 .gitlab-ci.yml 配流水线"
+  ],
+  "fits": "代码托管、CI/CD",
+  "caution": "免费最多 5 协作者",
+  "confidence": "high"
+ },
+ "ffd:https://huggingface.co": {
+  "what": "Hugging Face：开源模型 Hub，可在线训练/部署",
+  "how": [
+   "注册 huggingface.co",
+   "搜模型点 Use 即可在线试用",
+   "要 API 去 Settings 拿 token"
+  ],
+  "fits": "模型下载、训练、部署",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://www.netlify.com/": {
+  "what": "Netlify：静态网站/应用的构建托管平台",
+  "how": [
+   "注册 netlify.com 并连 Git 仓库",
+   "拖拽文件夹也可即时部署",
+   "在后台看构建日志与带宽用量"
+  ],
+  "fits": "静态站点托管",
+  "caution": "每月 300 credits（约 30GB 带宽）",
+  "confidence": "high"
+ },
+ "ffd:https://fonts.google.com/": {
+  "what": "Google Fonts：免费网络字体库",
+  "how": [
+   "打开 fonts.google.com 选字体",
+   "点 Get font 下载或复制嵌入链接",
+   "按提示把 link 标签加进网页"
+  ],
+  "fits": "网页字体",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://developers.google.com/speed/libraries/": {
+  "what": "Google Hosted Libraries：主流开源 JS 库的 CDN",
+  "how": [
+   "打开 developers.google.com/speed/libraries/",
+   "复制需要的库的 CDN 链接",
+   "用 script 标签引入页面"
+  ],
+  "fits": "前端库 CDN",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://education.github.com/pack": {
+  "what": "GitHub Education Pack：学生免费开发工具合集",
+  "how": [
+   "用学生邮箱/学籍证明注册 education.github.com",
+   "审核通过后可领 GitHub Pro、Copilot 等",
+   "按页面指引逐项激活"
+  ],
+  "fits": "学生开发工具",
+  "caution": "需学生身份审核",
+  "confidence": "high"
+ },
+ "ffd:https://www.cloud66.com/": {
+  "what": "Cloud 66：个人项目的免费部署托管",
+  "how": [
+   "注册 cloud66.com",
+   "添加一台部署服务器",
+   "配置后一键部署应用"
+  ],
+  "fits": "应用部署",
+  "caution": "个人项目免费，含 1 服务器",
+  "confidence": "high"
+ },
+ "ffd:https://alphai.io/developers": {
+  "what": "AlphaAI：金融新闻 API 与 MCP 服务",
+  "how": [
+   "注册 alphai.io/developers 拿 key",
+   "按文档调用新闻/影响分析接口",
+   "可在 MCP 客户端配置使用"
+  ],
+  "fits": "金融数据、新闻",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://www.paperspace.com/": {
+  "what": "Paperspace：云端 GPU/AI 训练环境",
+  "how": [
+   "注册 paperspace.com",
+   "建 Machine 选免费 GPU",
+   "Jupyter 里训练模型"
+  ],
+  "fits": "AI 训练、GPU",
+  "caution": "免费计划为公共实例",
+  "confidence": "high"
+ },
+ "ffd:https://calendly.com": {
+  "what": "Calendly：在线日程预约工具",
+  "how": [
+   "注册 calendly.com",
+   "设置可预约时段",
+   "把预约链接发给对方"
+  ],
+  "fits": "日程预约",
+  "caution": "免费 1 个活动类型",
+  "confidence": "high"
+ },
+ "ffd:https://cdox.ca": {
+  "what": "cDox：加拿大托管的私有文档编辑器",
+  "how": [
+   "注册 cdox.ca",
+   "新建文档即可协作编辑",
+   "可发布为网页"
+  ],
+  "fits": "文档协作",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://www.contentful.com/": {
+  "what": "Contentful：无头 CMS 内容管理",
+  "how": [
+   "注册 contentful.com",
+   "建空间与内容模型",
+   "用 API 拉取内容到前端"
+  ],
+  "fits": "内容管理",
+  "caution": "免费 1 个空间",
+  "confidence": "high"
+ },
+ "ffd:https://beanstalkapp.com/": {
+  "what": "Beanstalk：代码托管与部署工作流",
+  "how": [
+   "注册 beanstalkapp.com",
+   "建仓库推送代码",
+   "用内置工具审查与部署"
+  ],
+  "fits": "代码托管",
+  "caution": "免费 1 用户",
+  "confidence": "high"
+ },
+ "ffd:https://appcircle.io": {
+  "what": "Appcircle：移动端 CI/CD 自动化平台",
+  "how": [
+   "注册 appcircle.io",
+   "连 Git 仓库建构建流水线",
+   "配置自动打包发布"
+  ],
+  "fits": "移动 DevOps",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://appetize.io": {
+  "what": "Appetize：云端 Android/iOS 模拟器测试",
+  "how": [
+   "注册 appetize.io",
+   "上传应用包",
+   "在云端模拟器里跑测试"
+  ],
+  "fits": "移动测试",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://www.aikido.dev": {
+  "what": "Aikido：应用安全一体化平台（SCA/SAST 等）",
+  "how": [
+   "注册 aikido.dev",
+   "连代码仓库",
+   "按面板提示修漏洞"
+  ],
+  "fits": "应用安全",
+  "caution": "开源项目免费",
+  "confidence": "high"
+ },
+ "ffd:https://360username.com/": {
+  "what": "360username：跨 90+ 平台查用户名占用",
+  "how": [
+   "打开 360username.com",
+   "输入想查的用户名",
+   "看各平台匹配结果"
+  ],
+  "fits": "用户名查重",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://appho.st": {
+  "what": "Appho.st：移动应用托管分发平台",
+  "how": [
+   "注册 appho.st",
+   "上传 ipa/apk",
+   "生成下载链接分发"
+  ],
+  "fits": "应用分发",
+  "caution": "免费 5 应用/50 下载月",
+  "confidence": "high"
+ },
+ "ffd:https://bitnami.com/": {
+  "what": "Bitnami：预打包应用的 IaaS 部署",
+  "how": [
+   "注册 bitnami.com（VMware）",
+   "选应用与云厂商",
+   "一键启动实例"
+  ],
+  "fits": "应用部署",
+  "caution": "免费管理 1 个 AWS micro 实例",
+  "confidence": "high"
+ },
+ "ffd:https://www.ably.com/": {
+  "what": "Ably：实时消息/推送服务",
+  "how": [
+   "注册 ably.com",
+   "建 app 拿 key",
+   "用 SDK 订阅发布消息"
+  ],
+  "fits": "实时通信",
+  "caution": "免费档有限额度",
+  "confidence": "high"
+ },
+ "ffd:https://bugfender.com/": {
+  "what": "Bugfender：远程日志收集服务",
+  "how": [
+   "注册 bugfender.com",
+   "建 app 集成 SDK",
+   "在面板看日志"
+  ],
+  "fits": "日志监控",
+  "caution": "免费 10 万行/天",
+  "confidence": "high"
+ },
+ "ffd:https://www.autolocalise.com/": {
+  "what": "AutoLocalise：免维护翻译文件的本地化服务",
+  "how": [
+   "注册 autolocalise.com",
+   "接入内容源",
+   "自动产出翻译"
+  ],
+  "fits": "本地化",
+  "caution": "免费 1 万字符/月",
+  "confidence": "high"
+ },
+ "ffd:https://www.12hpy.com/": {
+  "what": "12happy：免费站点可用性监控+状态页",
+  "how": [
+   "注册 12hpy.com",
+   "添加监控目标",
+   "分享状态页链接"
+  ],
+  "fits": "可用性监控",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://axiom.co/": {
+  "what": "Axiom：日志存储与查询平台",
+  "how": [
+   "注册 axiom.co",
+   "建 dataset 接入日志源",
+   "用查询语言检索"
+  ],
+  "fits": "日志分析",
+  "caution": "免费 0.5TB/30 天留存",
+  "confidence": "high"
+ },
+ "ffd:https://www.algolia.com/": {
+  "what": "Algolia：托管搜索服务（容错/排序/UI 组件）",
+  "how": [
+   "注册 algolia.com",
+   "建 index 灌数据",
+   "前端接搜索组件"
+  ],
+  "fits": "站内搜索",
+  "caution": "免费档有限额度",
+  "confidence": "high"
+ },
+ "ffd:https://cloudcertprep.io": {
+  "what": "CloudCertPrep：AWS 认证免费模拟题库",
+  "how": [
+   "打开 cloudcertprep.io",
+   "选 CLF-C02 等考试",
+   "在线刷题"
+  ],
+  "fits": "AWS 备考",
+  "caution": "开源免费 1050+ 题",
+  "confidence": "high"
+ },
+ "ffd:https://www.unitpost.com/": {
+  "what": "Unitpost：事务/营销邮件发送服务",
+  "how": [
+   "注册 unitpost.com",
+   "配发信域名",
+   "用 API/SDK 发邮件"
+  ],
+  "fits": "邮件发送",
+  "caution": "免费 5000 封/月",
+  "confidence": "high"
+ },
+ "ffd:https://configcat.com": {
+  "what": "ConfigCat：功能开关（feature flag）服务",
+  "how": [
+   "注册 configcat.com",
+   "建 flag 与配置",
+   "在代码里接 SDK 读取"
+  ],
+  "fits": "功能开关",
+  "caution": "免费档无限团队",
+  "confidence": "high"
+ },
+ "ffd:https://backforms.com": {
+  "what": "Backforms：无头表单后端（收提交/防 spam）",
+  "how": [
+   "注册 backforms.com",
+   "建表单拿 endpoint",
+   "把 form action 指向它"
+  ],
+  "fits": "表单后端",
+  "caution": "免费 300 提交/月",
+  "confidence": "high"
+ },
+ "ffd:https://arize.com/": {
+  "what": "Arize AX：AI 可观测与评估平台",
+  "how": [
+   "注册 arize.com",
+   "接入模型/agent 数据",
+   "在面板看评估指标"
+  ],
+  "fits": "AI 监控",
+  "caution": "免费档有限额度",
+  "confidence": "high"
+ },
+ "ffd:https://getampt.com/": {
+  "what": "ampt.dev：AWS 上的 JS 应用部署平台",
+  "how": [
+   "注册 ampt.dev",
+   "连仓库自动构建",
+   "部署到 AWS"
+  ],
+  "fits": "JS 应用部署",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://www.activepieces.com": {
+  "what": "Activepieces：开源自动化流程（Zapier 替代）",
+  "how": [
+   "注册 activepieces.com",
+   "选触发器与动作连应用",
+   "运行/调试流程"
+  ],
+  "fits": "自动化集成",
+  "caution": "开源可自托管",
+  "confidence": "high"
+ },
+ "ffd:https://developers.cloudflare.com/1.1.1.1/": {
+  "what": "Cloudflare 1.1.1.1：免费公共 DNS 解析器",
+  "how": [
+   "设备 DNS 设为 1.1.1.1",
+   "或装 1.1.1.1 App 启用加密",
+   "即生效"
+  ],
+  "fits": "DNS 解析",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://www.4everland.org/": {
+  "what": "4EVERLAND：兼容 S3 的去中心化存储",
+  "how": [
+   "注册 4everland.org",
+   "建 bucket 拿 access key",
+   "用 S3 API/CLI 上传"
+  ],
+  "fits": "对象存储",
+  "caution": "免费档有限额度",
+  "confidence": "high"
+ },
+ "ffd:https://www.8base.com/": {
+  "what": "8base：全栈低代码开发平台",
+  "how": [
+   "注册 8base.com",
+   "建数据模型",
+   "用 API/界面操作数据"
+  ],
+  "fits": "低代码后端",
+  "caution": "免费档有限额度",
+  "confidence": "high"
+ },
+ "ffd:https://www.vpn.net/": {
+  "what": "Hamachi：组网 VPN（类局域网）",
+  "how": [
+   "注册 vpn.net 账号",
+   "装 Hamachi 客户端",
+   "建网络并邀请成员"
+  ],
+  "fits": "内网组网",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:google/lyria-4": {
+  "what": "Google Lyria 4：音乐生成模型（免费档）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 google/lyria-4"
+  ],
+  "fits": "音乐生成",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:scaledown/toolcall-fast:free": {
+  "what": "ScaleDown Toolcall Fast：工具调用优化模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 scaledown/toolcall-fast:free"
+  ],
+  "fits": "工具调用、Agent",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:~recursive/flint-latest:free": {
+  "what": "Recursive Flint Latest：通用对话模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 ~recursive/flint-latest:free"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:recursive/flint-v1.1:free": {
+  "what": "Recursive Flint 1.1：通用对话模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 recursive/flint-v1.1:free"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:scaledown/toolcall:free": {
+  "what": "ScaleDown Toolcall：工具调用优化模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 scaledown/toolcall:free"
+  ],
+  "fits": "工具调用、Agent",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:liquid/lfm-3-1.7b:free": {
+  "what": "LiquidAI LFM3-1.7B：轻量端侧模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 liquid/lfm-3-1.7b:free"
+  ],
+  "fits": "轻量任务",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:nvidia/nemotron-3.5-super-vl:free": {
+  "what": "NVIDIA Nemotron 3.5 Super VL：视觉语言模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 nvidia/nemotron-3.5-super-vl:free"
+  ],
+  "fits": "视觉理解",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:~z-ai/glm-latest:free": {
+  "what": "Z.ai GLM Latest：智谱 GLM 最新模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 ~z-ai/glm-latest:free"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:z-ai/glm-5.3:free": {
+  "what": "Z.ai GLM 5.3：智谱 GLM 5.3（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 z-ai/glm-5.3:free"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:nvidia/nemotron-3.5-lightning:free": {
+  "what": "NVIDIA Nemotron 3.5 Lightning：高速模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 nvidia/nemotron-3.5-lightning:free"
+  ],
+  "fits": "通用、高速",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free": {
+  "what": "NVIDIA Nemotron 3 Ultra 550B：大参数模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 nvidia/nemotron-3-ultra-550b-a55b:free"
+  ],
+  "fits": "复杂推理",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+  "what": "NVIDIA Nemotron 3 Nano Omni：多模态推理模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+  ],
+  "fits": "推理、多模态",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:google/gemma-4-26b-a4b-it:free": {
+  "what": "Google Gemma 4 26B：开源对话模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 google/gemma-4-26b-a4b-it:free"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:google/gemma-4-31b-it:free": {
+  "what": "Google Gemma 4 31B：开源对话模型（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 google/gemma-4-31b-it:free"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "openrouter:google/lyria-3-pro-preview": {
+  "what": "Google Lyria 3 Pro Preview：音乐生成预览版（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 google/lyria-3-pro-preview"
+  ],
+  "fits": "音乐生成",
+  "caution": "预览版",
+  "confidence": "high"
+ },
+ "openrouter:google/lyria-3-clip-preview": {
+  "what": "Google Lyria 3 Clip Preview：音乐片段生成预览（免费）",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 google/lyria-3-clip-preview"
+  ],
+  "fits": "音乐生成",
+  "caution": "预览版",
+  "confidence": "high"
+ },
+ "openrouter:openrouter/free": {
+  "what": "OpenRouter Free：自动路由到免费模型的入口",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填 openrouter/free"
+  ],
+  "fits": "通用（自动选免费模型）",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:AION Labs": {
+  "what": "故事/创意写作优化的模型 API，OpenAI 兼容",
+  "how": [
+   "注册 aionlabs.ai 拿 key",
+   "把 base_url 设为 https://api.aionlabs.ai/v1",
+   "模型填 aion-labs/aion-2.0"
+  ],
+  "fits": "写作、轻量代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:AnyAPI AI": {
+  "what": "聚合 400+ 模型的统一 API 网关，免信用卡",
+  "how": [
+   "注册 anyapi.ai 拿 key",
+   "base_url 设为 https://api.anyapi.ai/v1",
+   "模型填 dots-studio/dots-3-note-preview:free"
+  ],
+  "fits": "通用对话、多模型切换",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Bee By HEOSSI": {
+  "what": "提供自研 cell 模型的免费 API，OpenAI 兼容",
+  "how": [
+   "注册 bee.heossi.com 拿 key",
+   "base_url 设为 https://api.bee.heossi.com/bee",
+   "模型填 bee-cell"
+  ],
+  "fits": "通用对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Cheapllm.shop": {
+  "what": "测试期不限速的推理站，供 DeepSeek/Qwen 模型",
+  "how": [
+   "注册 cheapllm.shop 拿 key",
+   "base_url 设为 https://cheapllm.shop/v1",
+   "模型填 qwen4-35b-a3b"
+  ],
+  "fits": "写代码",
+  "caution": "测试期后限速 5000 输入+1000 输出 tokens",
+  "confidence": "high"
+ },
+ "byok:Cloudflare Workers AI": {
+  "what": "Cloudflare 边缘网络上的模型推理，含代码/对话模型",
+  "how": [
+   "登录 dash.cloudflare.com 开通 Workers AI",
+   "base_url 用 https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
+   "模型填 @cf/qwen/qwen2.5-coder-32b-instruct"
+  ],
+  "fits": "写代码、通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Cohere AI": {
+  "what": "企业级 NLP，Command 系列适合 RAG/工具调用",
+  "how": [
+   "注册 dashboard.cohere.com 拿 key",
+   "base_url 设为 https://api.cohere.com/v2",
+   "模型填 command-a-03-2025"
+  ],
+  "fits": "检索增强、Agent",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:ElectronHub": {
+  "what": "按额度计费的推理聚合站，模型目录大",
+  "how": [
+   "注册 electronhub.ai 拿 key",
+   "base_url 设为 https://api.electronhub.ai/v1",
+   "模型填 auto"
+  ],
+  "fits": "通用",
+  "caution": "每周仅 $0.25 额度",
+  "confidence": "high"
+ },
+ "byok:EvolveX": {
+  "what": "轻量推理聚合站，供 Google/Meta/MiniMax 模型",
+  "how": [
+   "注册 evolvex.gg 拿 key",
+   "base_url 设为 https://api.evolvex.gg/v1",
+   "模型填 minimaxai/minimax-m3.1-flash"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:FortyTwo": {
+  "what": "免费模型的推理服务，OpenAI 兼容",
+  "how": [
+   "注册 fortytwo.network 拿 key",
+   "base_url 设为 https://api.fortytwo.network/v1",
+   "模型填 deepseek/deepseek-v4.1-flash-1017:free"
+  ],
+  "fits": "推理、通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Free.ai": {
+  "what": "自托管模型的轻量推理服务",
+  "how": [
+   "注册 free.ai 拿 key",
+   "base_url 设为 https://api.free.ai/v1",
+   "模型填 qwen-vl"
+  ],
+  "fits": "视觉、通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:FreeInference": {
+  "what": "研究向推理聚合站，供 DeepSeek 等模型",
+  "how": [
+   "注册 freeinference.org 拿 key",
+   "base_url 设为 https://freeinference.org/v1",
+   "模型填 deepseek-v4-flash"
+  ],
+  "fits": "推理",
+  "caution": "每日 $8 额度、2 并发",
+  "confidence": "high"
+ },
+ "byok:Gonka Broker": {
+  "what": "代理网关，单 OpenAI 兼容入口路由到多家",
+  "how": [
+   "注册 gonkabroker.com 拿 key",
+   "base_url 设为 https://proxy.gonkabroker.com/v1/",
+   "模型填 deepseek-ai/DeepSeek-V4-Flash-0731"
+  ],
+  "fits": "推理",
+  "caution": "约每月 1M tokens",
+  "confidence": "high"
+ },
+ "byok:Google Gemini": {
+  "what": "Google Gemini 模型官方 API，免费档限速",
+  "how": [
+   "登录 aistudio.google.com 拿 key",
+   "base_url 设为 https://generativelanguage.googleapis.com/v1beta",
+   "模型填 models/gemini-2.5-flash"
+  ],
+  "fits": "通用、长上下文",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:GrexLabs": {
+  "what": "免费模型推理网关，OpenAI 兼容",
+  "how": [
+   "注册 grexlabs.in 拿 key",
+   "base_url 设为 https://www.grexlabs.in/api/v1",
+   "模型填 auto:free"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Groq API": {
+  "what": "低延迟推理，免费档每日补额度",
+  "how": [
+   "注册 console.groq.com 拿 key",
+   "base_url 设为 https://api.groq.com/openai/v1",
+   "模型填 allam-2-7b"
+  ],
+  "fits": "通用、低延迟",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:HelixMind": {
+  "what": "轻量推理站，少量免费模型",
+  "how": [
+   "注册 helixmind.online 拿 key",
+   "base_url 设为 https://helixmind.online/v1",
+   "模型填 qwen3.6-35b-a3b"
+  ],
+  "fits": "通用",
+  "caution": "3 RPM/50 RPD 额度小",
+  "confidence": "high"
+ },
+ "byok:Intern AI": {
+  "what": "上海 AI Lab 官方 InternLM API",
+  "how": [
+   "注册 chat.intern-ai.org.cn 拿 key",
+   "base_url 设为 https://chat.intern-ai.org.cn/api/v1/",
+   "模型填 intern-latest"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Kado AI": {
+  "what": "免费模型推理服务，OpenAI 兼容",
+  "how": [
+   "注册 kado.so 拿 key",
+   "base_url 设为 https://api.kado.so/v1",
+   "模型填 kado"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Kenari AI": {
+  "what": "精选免费模型，OpenAI 兼容",
+  "how": [
+   "注册 kenari.id 拿 key",
+   "base_url 设为 https://kenari.id/v1",
+   "模型填 beam-1-0-contributor:free"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:Kilo Gateway": {
+  "what": "编码 Agent 平台，代理 OpenRouter 免费模型",
+  "how": [
+   "注册 app.kilo.ai 拿 key",
+   "base_url 设为 https://api.kilo.ai/api/gateway",
+   "模型填 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+  ],
+  "fits": "写代码、Agent",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:LiteRouter": {
+  "what": "轻量推理站，部分免费模型不限次",
+  "how": [
+   "注册 literouter.com 拿 key",
+   "base_url 设为 https://api.literouter.com/v1",
+   "模型填 deepseek-v3.1:free"
+  ],
+  "fits": "推理",
+  "caution": "1 并发",
+  "confidence": "high"
+ },
+ "byok:LLM7.IO": {
+  "what": "开源模型推理，Llama.cpp 后端",
+  "how": [
+   "注册 llm7.io 拿 key",
+   "base_url 设为 https://api.llm7.io/v1",
+   "模型填 codestral-latest"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:MegaNova AI": {
+  "what": "社区微调模型推理站（Llama 变体）",
+  "how": [
+   "注册 meganova.ai 拿 key",
+   "base_url 设为 https://api.meganova.ai/v1",
+   "模型填 BruhzWater/Sapphira-L3.3-70b-0.1"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Merkium": {
+  "what": "独立小实验室的 OpenAI 兼容免费 API",
+  "how": [
+   "注册 merhium.nl 拿 key",
+   "base_url 设为 https://chat.merkium.nl/api/v1",
+   "模型填 ganymede-1.1"
+  ],
+  "fits": "通用",
+  "caution": "每 2 秒 1 请求",
+  "confidence": "high"
+ },
+ "byok:Mixlayer": {
+  "what": "开源模型推理平台，OpenAI 兼容",
+  "how": [
+   "注册 mixlayer.ai 拿 key",
+   "base_url 设为 https://models.mixlayer.ai/v1",
+   "模型填 qwen/qwen3.5-4b-free"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Naga AI": {
+  "what": "轻量推理站，少量免费模型",
+  "how": [
+   "注册 naga.ac 拿 key",
+   "base_url 设为 https://api.naga.ac/v1",
+   "模型填 liquid/lfm-3-1.7b:free"
+  ],
+  "fits": "通用",
+  "caution": "10 RPM/100 RPD",
+  "confidence": "high"
+ },
+ "byok:NVIDIA NIM": {
+  "what": "NVIDIA 官方免费 API 目录，100+ 模型",
+  "how": [
+   "注册 build.nvidia.com 拿 key",
+   "base_url 设为 https://integrate.api.nvidia.com/v1",
+   "模型填 google/diffusiongemma-26b-a4b-it"
+  ],
+  "fits": "通用、图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Orcarouter": {
+  "what": "免费模型 API 网关，OpenAI 兼容",
+  "how": [
+   "注册 orcarouter.ai 拿 key",
+   "base_url 设为 https://api.orcarouter.ai/v1",
+   "模型填 deepseek/deepseek-v4.1-flash-1214-free"
+  ],
+  "fits": "通用",
+  "caution": "限速未标明",
+  "confidence": "high"
+ },
+ "byok:Poixe AI": {
+  "what": "聚合 OpenAI/Anthropic/Google 的统一网关",
+  "how": [
+   "注册 poixe.com 拿 key",
+   "base_url 设为 https://api.poixe.com/v1",
+   "模型填 gemini-2.5-flash-lite:free"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:PLaMo API": {
+  "what": "Preferred AI 的日语系模型推理服务",
+  "how": [
+   "注册 platform.preferredai.jp 拿 key",
+   "base_url 设为 https://api.platform.preferredai.jp/v1",
+   "模型填 plamo-3.0-prime"
+  ],
+  "fits": "通用、日语",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Pooled AI": {
+  "what": "MiniMax 官方模型的免费推理站",
+  "how": [
+   "注册 ai.pooled.dev 拿 key",
+   "base_url 设为 https://ai.pooled.dev/v1",
+   "模型填 MiniMax-M2.5-Official"
+  ],
+  "fits": "通用",
+  "caution": "仅 MiniMax 模型",
+  "confidence": "high"
+ },
+ "byok:Routeway AI": {
+  "what": "统一 API 网关，:free 后缀免费模型",
+  "how": [
+   "注册 routeway.ai 拿 key",
+   "base_url 设为 https://api.routeway.ai/v1",
+   "模型填 gemma-4-26b-a4b-it-chimerax:free"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:SEA-LION": {
+  "what": "新加坡 AI 的东南亚语言模型 API",
+  "how": [
+   "注册 sea-lion.ai 拿 key",
+   "base_url 设为 https://api.sea-lion.ai/v1",
+   "模型填 aisingapore/Gemma-SEA-LION-v4-27B-IT"
+  ],
+  "fits": "通用、东南亚语",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Synap": {
+  "what": "免费 qwen3-coder-30b 代码模型端点",
+  "how": [
+   "注册 synap.linkrra.com 拿 key",
+   "base_url 设为 https://synap.linkrra.com/v1",
+   "模型填 qwen3-coder-30b"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:TokenHarbor": {
+  "what": "mimo/DeepSeek 模型免费推理，7 天滚动额度",
+  "how": [
+   "注册 tokenharbor.ai 拿 key",
+   "base_url 设为 https://tokenharbor.ai/v1",
+   "模型填 mimo-v2.5:free"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:TokenReply": {
+  "what": "轻量推理站，供 Google/DeepSeek 模型",
+  "how": [
+   "注册 tokenreply.com 拿 key",
+   "base_url 设为 https://api.tokenreply.com/v1",
+   "模型填 dots-3-note-preview"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型，3 RPM",
+  "confidence": "high"
+ },
+ "byok:Typhoon AI": {
+  "what": "OpenTyphoon 泰语系模型免费 API",
+  "how": [
+   "注册 opentyphoon.ai 拿 key",
+   "base_url 设为 https://api.opentyphoon.ai/v1",
+   "模型填 typhoon-v2.5-30b-a3b-instruct"
+  ],
+  "fits": "通用、泰语",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Void AI": {
+  "what": "推理聚合站，供 OpenAI/Google/DeepSeek/Qwen",
+  "how": [
+   "注册 voidai.app 拿 key",
+   "base_url 设为 https://api.voidai.app/v1",
+   "模型填 deepseek-v3.2"
+  ],
+  "fits": "推理",
+  "caution": "每日 125,000 credits",
+  "confidence": "high"
+ },
+ "byok:Vaaya AI": {
+  "what": "免费模型推理，每日重置额度",
+  "how": [
+   "注册 vaaya.ai 拿 key",
+   "base_url 设为 https://vaaya.ai/api/llm/v1",
+   "模型填 vaaya/free"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:xKiro AI": {
+  "what": "API 网关，供 DeepSeek/Qwen/Mistral 免费模型",
+  "how": [
+   "注册 xkiro.com 拿 key",
+   "base_url 设为 https://api.xkiro.com/v1",
+   "模型填 cohere/aya-expanse-32b"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:Zhipu AI": {
+  "what": "智谱 GLM 系列官方 API",
+  "how": [
+   "注册 z.ai 拿 key",
+   "base_url 设为 https://api.z.ai/api/paas/v4",
+   "模型填 glm-4.7-flash"
+  ],
+  "fits": "通用",
+  "caution": "1 并发",
+  "confidence": "high"
+ },
+ "byok:Zylo API": {
+  "what": "统一推理站，供 DeepSeek/NVIDIA 模型",
+  "how": [
+   "注册 zyloai.net 拿 key",
+   "base_url 设为 https://api.zyloai.net/v1",
+   "模型填 laguna-xs-2.1"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Agnes AI": {
+  "what": "flash/pro 双档模型，每日额度宽裕",
+  "how": [
+   "注册 agnes-ai.com 拿 key",
+   "base_url 设为 https://apihub.agnes-ai.com/v1",
+   "模型填 agnes-2.5-flash"
+  ],
+  "fits": "通用、备用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Concentrate AI": {
+  "what": "免费 GPT-OSS/Apodex 模型端点",
+  "how": [
+   "注册 concentrate.ai 拿 key",
+   "base_url 设为 https://api.concentrate.ai/v1",
+   "模型填 gpt-oss-120b"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:APIShare": {
+  "what": "社区 API 聚合，暴露开源模型免费路由",
+  "how": [
+   "注册 apishare.cc 拿 key",
+   "base_url 设为 https://apishare.cc/v1",
+   "模型填 ApiShare/zhipu/glm-5.2:free"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:Auriko": {
+  "what": "统一网关，100+ 模型",
+  "how": [
+   "注册 auriko.ai 拿 key",
+   "base_url 设为 https://api.auriko.ai/v1",
+   "模型填 glm-4.5-flash"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:BazaarLink": {
+  "what": "轻量免费模型网关",
+  "how": [
+   "注册 bazaarlink.ai 拿 key",
+   "base_url 设为 https://api.bazaarlink.ai/v1",
+   "模型填 auto:free"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:DGrid": {
+  "what": "轻量免费模型网关",
+  "how": [
+   "注册 dgrid.ai 拿 key",
+   "base_url 设为 https://api.dgrid.ai/v1",
+   "模型填 meta-llama/llama-3.3-70b-instruct:free"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型，100 RPD",
+  "confidence": "high"
+ },
+ "byok:Electra API (MakuluLinux)": {
+  "what": "MakuluLinux 的单模型免费推理",
+  "how": [
+   "访问 makululinux.us:2007",
+   "base_url 设为 https://makululinux.us:2007/v1",
+   "模型填 electra-free"
+  ],
+  "fits": "通用",
+  "caution": "50 RPD，单模型",
+  "confidence": "low"
+ },
+ "byok:FastRouter": {
+  "what": "轻量推理站，:free 后缀模型",
+  "how": [
+   "注册 fastrouter.ai 拿 key",
+   "base_url 设为 https://api.fastrouter.ai/api/v1",
+   "模型填 nvidia/nemotron-3-super:free"
+  ],
+  "fits": "通用",
+  "caution": "每模型 10 RPD",
+  "confidence": "high"
+ },
+ "byok:Inpherio AI": {
+  "what": "免费模型推理，OpenAI 兼容",
+  "how": [
+   "注册 inpherio.co.uk 拿 key",
+   "base_url 设为 https://inpherio.co.uk/v1",
+   "模型填 falcon3:1b"
+  ],
+  "fits": "通用",
+  "caution": "25 RPD，1 并发",
+  "confidence": "high"
+ },
+ "byok:LLMTR": {
+  "what": "多模型免费端点，OpenAI 兼容",
+  "how": [
+   "注册 llmtr.com 拿 key",
+   "base_url 设为 https://llmtr.com/v1",
+   "模型填 liquid/lfm3-1.7b-free"
+  ],
+  "fits": "通用",
+  "caution": "限速未标明",
+  "confidence": "high"
+ },
+ "byok:Munito AI": {
+  "what": "欧盟 LLM 提供商，含 OCR/视觉模型",
+  "how": [
+   "注册 munito.ai 拿 key",
+   "base_url 设为 https://api.munito.ai/inference/v1",
+   "模型填 lightonai/lightonocr-2-1b"
+  ],
+  "fits": "视觉、OCR",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:OpenRouter": {
+  "what": "统一 API 网关，数百模型，:free 免费档",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设为 https://openrouter.ai/api/v1",
+   "模型填 google/gemma-4-26b-a4b-it:free"
+  ],
+  "fits": "通用",
+  "caution": "免费档 20 RPM/50 RPD",
+  "confidence": "high"
+ },
+ "byok:Opper": {
+  "what": "API 网关，免费社区模型",
+  "how": [
+   "注册 opper.ai 拿 key",
+   "base_url 设为 https://api.opper.ai/v3/compat",
+   "模型填 gemini/gemma-4-31b"
+  ],
+  "fits": "通用",
+  "caution": null,
+  "confidence": "high"
+ },
+ "byok:Requesty": {
+  "what": "API 路由，免费模型 OpenAI 兼容",
+  "how": [
+   "注册 requesty.ai 拿 key",
+   "base_url 设为 https://router.requesty.ai/v1",
+   "模型填 google/gemma-4-31b-it"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:TensTorrent": {
+  "what": "免费模型推理，OpenAI 兼容",
+  "how": [
+   "注册 console.tenstorrent.com 拿 key",
+   "base_url 设为 https://console.tenstorrent.com/v1",
+   "模型填 deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  ],
+  "fits": "推理",
+  "caution": "仅免费模型",
+  "confidence": "high"
+ },
+ "byok:Tokeness": {
+  "what": "自动路由的单免费模型网关",
+  "how": [
+   "注册 tokeness.dev 拿 key",
+   "base_url 设为 https://n.tokeness.dev/v1",
+   "模型填 tokeness/free"
+  ],
+  "fits": "通用",
+  "caution": "仅免费模型，限速未标明",
+  "confidence": "high"
+ },
+ "freequota:google-gemini-api": {
+  "what": "Google Gemini 系列模型的官方免费 API",
+  "how": [
+   "登录 aistudio.google.com 拿 key",
+   "base_url 用 Gemini 兼容端点或 AI Studio",
+   "模型选 Gemini 3.5 Flash 等免费档"
+  ],
+  "fits": "对话、写作、代码、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:groq": {
+  "what": "低延迟开源模型推理，每日补额度",
+  "how": [
+   "注册 console.groq.com 拿 key",
+   "base_url 设 https://api.groq.com/openai/v1",
+   "模型选 gpt-oss 等开源模型"
+  ],
+  "fits": "对话、写作、代码、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:openrouter-free": {
+  "what": "统一网关路由到 :free 免费模型",
+  "how": [
+   "注册 openrouter.ai 拿 key",
+   "base_url 设 https://openrouter.ai/api/v1",
+   "模型填带 :free 后缀的 id"
+  ],
+  "fits": "对话、写作、代码、研究",
+  "caution": "免费档 50 RPD",
+  "confidence": "high"
+ },
+ "freequota:cohere": {
+  "what": "Command 聊天/Embed/Rerank 企业 API",
+  "how": [
+   "注册 dashboard.cohere.com 拿 key",
+   "base_url 设 https://api.cohere.com/v2",
+   "模型填 command 系列"
+  ],
+  "fits": "检索增强、对话",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:sambanova-cloud": {
+  "what": "SambaNova 硬件上的开源模型推理",
+  "how": [
+   "注册 cloud.sambanova.ai 拿 key",
+   "base_url 按文档设置",
+   "模型选 Llama/Qwen 等"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:nvidia-nim": {
+  "what": "NVIDIA GPU 上的开源模型免费端点",
+  "how": [
+   "注册 build.nvidia.com 拿 key",
+   "base_url 设 https://integrate.api.nvidia.com/v1",
+   "模型选目录里的开源模型"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:alibaba-qwen-model-studio": {
+  "what": "阿里云百炼上的 Qwen 模型 API",
+  "how": [
+   "注册 Alibaba Cloud Model Studio 拿 key",
+   "base_url 按百炼文档设置",
+   "模型填 qwen 系列"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:zhipu-glm-zai": {
+  "what": "智谱 GLM 系列模型 API",
+  "how": [
+   "注册 z.ai 拿 key",
+   "base_url 设 https://api.z.ai/api/paas/v4",
+   "模型填 glm 系列"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:siliconflow": {
+  "what": "开源模型推理 API（按量付费+免费档）",
+  "how": [
+   "注册 siliconflow.com 拿 key",
+   "base_url 按文档设置",
+   "模型选开源模型"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:novita-ai": {
+  "what": "无服务器开源模型 API 与 GPU 云",
+  "how": [
+   "注册 novita.ai 拿 key",
+   "base_url 按文档设置",
+   "模型选开源模型"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:venice-ai": {
+  "what": "隐私/无审查 AI 应用与 API",
+  "how": [
+   "注册 venice.ai",
+   "网页直接对话或拿 API key",
+   "模型选 Venice 目录"
+  ],
+  "fits": "对话、写作",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:gmi-cloud": {
+  "what": "GPU 云与开源模型推理引擎",
+  "how": [
+   "注册 gmicloud.ai",
+   "选模型开推理端点",
+   "按 OpenAI 兼容调用"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:nebius-ai-studio": {
+  "what": "Nebius Token Factory 开源模型推理",
+  "how": [
+   "注册 token factory 拿 key",
+   "base_url 按文档设置",
+   "模型选开源模型"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:inception-labs-mercury": {
+  "what": "Mercury 扩散式 LLM API",
+  "how": [
+   "注册 inceptionlabs.ai 拿 key",
+   "base_url 按文档设置",
+   "模型填 mercury"
+  ],
+  "fits": "对话、写作",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cursor": {
+  "what": "AI 代码编辑器（现归 Grok Build）",
+  "how": [
+   "下载 cursor.com 客户端",
+   "登录账号",
+   "在编辑器里用 AI 补全/对话"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:windsurf": {
+  "what": "Agentic IDE（2026 年 6 月改名 Devin Desktop）",
+  "how": [
+   "下载 windsurf.com 客户端",
+   "登录账号",
+   "用 Cascade agent 写代码"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:github-copilot-free": {
+  "what": "GitHub AI 结对编程，个人免费档",
+  "how": [
+   "用 GitHub 账号开通 Copilot Free",
+   "在 IDE 装 Copilot 扩展",
+   "登录即用"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "low"
+ },
+ "freequota:jetbrains-ai-assistant": {
+  "what": "JetBrains IDE 内置 AI 助手",
+  "how": [
+   "在 JetBrains IDE 设置里启用 AI Assistant",
+   "登录 JetBrains 账号",
+   "在编辑器内使用"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:amazon-q-developer": {
+  "what": "AWS 的 AI 编码助手（IDE+CLI）",
+  "how": [
+   "注册 AWS 账号开通 Q Developer",
+   "在 IDE 装扩展或装 CLI",
+   "登录 AWS Builder ID"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:google-jules": {
+  "what": "Google 异步编码 agent（Gemini Code Assist）",
+  "how": [
+   "访问 jules.google 登录 Google 账号",
+   "连 GitHub 仓库",
+   "派任务给 agent"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:v0-by-vercel": {
+  "what": "提示词生成 React/Next.js UI",
+  "how": [
+   "注册 v0.app",
+   "输入需求描述",
+   "迭代生成并复制代码"
+  ],
+  "fits": "写代码、UI",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:lovable": {
+  "what": "AI 生成全栈 Web 应用",
+  "how": [
+   "注册 lovable.dev",
+   "描述想要的 App",
+   "在线迭代并发布"
+  ],
+  "fits": "写代码、全栈",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:trae": {
+  "what": "字节跳动 AI IDE（SOLO agent 模式）",
+  "how": [
+   "下载 trae.ai 客户端",
+   "登录账号",
+   "用 agent 模式写代码"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:kiro": {
+  "what": "AWS 规范驱动 agentic IDE",
+  "how": [
+   "下载 kiro.dev",
+   "登录 AWS Builder ID",
+   "按 spec 流程开发"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:perplexity-api": {
+  "what": "带搜索引用的 Sonar/Agent API",
+  "how": [
+   "注册 perplexity.ai 拿 key",
+   "base_url 设 https://api.perplexity.ai",
+   "模型填 sonar"
+  ],
+  "fits": "检索、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:ai21": {
+  "what": "Jamba 等 AI21 模型 API",
+  "how": [
+   "注册 ai21.com 拿 key",
+   "base_url 按文档设置",
+   "模型填 jamba"
+  ],
+  "fits": "对话、写作",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:reka": {
+  "what": "Reka 聊天与视觉 API",
+  "how": [
+   "注册 reka.ai 拿 key",
+   "base_url 按文档设置",
+   "模型填 reka"
+  ],
+  "fits": "对话、视觉",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:continue": {
+  "what": "开源 AI 代码助手（BYOK/本地模型）",
+  "how": [
+   "在 VS Code/JetBrains 装 Continue 扩展",
+   "配置模型（自带 key 或本地）",
+   "在编辑器内对话/补全"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:bolt-new": {
+  "what": "浏览器里的 AI 应用生成器（StackBlitz）",
+  "how": [
+   "注册 bolt.new",
+   "描述想要的 App",
+   "在线生成并编辑"
+  ],
+  "fits": "写代码、全栈",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:amp": {
+  "what": "Sourcegraph 拆分的 agentic 编码工具",
+  "how": [
+   "注册 amp.code 或装 CLI",
+   "连仓库",
+   "派任务给 agent"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:zed-ai": {
+  "what": "高性能编辑器 + 可选 AI 功能",
+  "how": [
+   "下载 zed.dev",
+   "配置 AI key 或本地模型",
+   "用面板对话/编辑"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:iflytek-spark-api": {
+  "what": "讯飞星火/星辰 MaaS 模型 API",
+  "how": [
+   "注册讯飞开放平台拿 key",
+   "按星辰 MaaS 文档调用",
+   "模型填 spark/xingchen"
+  ],
+  "fits": "对话、写作",
+  "caution": null,
+  "confidence": "low"
+ },
+ "freequota:ovhcloud-ai-endpoints": {
+  "what": "欧盟托管的开源模型（OpenAI 兼容）",
+  "how": [
+   "注册 OVHcloud AI services",
+   "建端点拿 key",
+   "base_url 按文档设置"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cloudflare-workers-ai": {
+  "what": "Cloudflare 网络上的无服务器开源模型推理",
+  "how": [
+   "登录 dash.cloudflare.com 开通",
+   "base_url 用 accounts/{id}/ai/v1",
+   "模型填 @cf/ 前缀模型"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:ibm-watsonx-ai": {
+  "what": "IBM Granite 与第三方基础模型",
+  "how": [
+   "注册 ibm.com/watsonx 拿 key",
+   "base_url 按文档设置",
+   "模型选 Granite 等"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:vercel-ai-gateway": {
+  "what": "多供应商模型统一 API（零 token 加价）",
+  "how": [
+   "注册 vercel.com",
+   "在控制台建 gateway key",
+   "base_url 按文档设置"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:requesty": {
+  "what": "欧盟托管的 600+ 模型网关/路由",
+  "how": [
+   "注册 requesty.ai 拿 key",
+   "base_url 设 https://router.requesty.ai/v1",
+   "模型选目录"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:opper-ai": {
+  "what": "欧盟托管的 700+ 模型网关",
+  "how": [
+   "注册 opper.ai 拿 key",
+   "base_url 按文档设置",
+   "模型选目录"
+  ],
+  "fits": "对话、写作、代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:openai-codex": {
+  "what": "OpenAI 编码 agent（桌面/网页/CLI）",
+  "how": [
+   "注册 openai.com 账号",
+   "装 Codex 桌面端或 CLI",
+   "连仓库派任务"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:google-antigravity": {
+  "what": "Google agent 优先开发平台（桌面应用）",
+  "how": [
+   "下载 Antigravity 桌面端",
+   "登录 Google 账号",
+   "用 agent 开发"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "low"
+ },
+ "freequota:cline": {
+  "what": "开源编码 agent（VS Code/JetBrains/CLI）",
+  "how": [
+   "装 Cline 扩展",
+   "配置模型 key",
+   "在 IDE 内派任务"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:aider": {
+  "what": "终端里的开源 AI 结对编程",
+  "how": [
+   "pip install aider-chat 或装二进制",
+   "配置模型 key",
+   "在仓库目录运行 aider"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:opencode": {
+  "what": "开源终端编码 agent（内置免费模型）",
+  "how": [
+   "装 opencode CLI",
+   "直接运行（内置免费模型）",
+   "在终端里对话编码"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:kilo-code": {
+  "what": "开源编码 agent（VS Code/JetBrains/CLI）",
+  "how": [
+   "装 Kilo Code 扩展",
+   "配置模型",
+   "在 IDE 内派任务"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:roomote": {
+  "what": "Roo Code 团队的可自托管云端编码 agent",
+  "how": [
+   "访问 roomote 官网",
+   "连仓库",
+   "派任务给云端 agent"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:coderabbit": {
+  "what": "PR 的 AI 代码审查（IDE+CLI）",
+  "how": [
+   "连 GitHub 装 CodeRabbit App",
+   "对 PR 自动审查",
+   "按建议修改"
+  ],
+  "fits": "代码审查",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:greptile": {
+  "what": "学习代码库的 AI 审查 agent",
+  "how": [
+   "连 GitHub 装 Greptile",
+   "对 PR 自动审查",
+   "理解仓库上下文"
+  ],
+  "fits": "代码审查",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:factory-droid": {
+  "what": "自主编码 agent（终端/IDE）",
+  "how": [
+   "注册 factory.ai",
+   "装 Droid",
+   "派任务自动完成"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:warp": {
+  "what": "AI 原生终端与 agent shell",
+  "how": [
+   "下载 warp.dev",
+   "登录账号",
+   "在终端用 AI/Warp Drive"
+  ],
+  "fits": "终端、写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:base44": {
+  "what": "带后端/认证/数据库的 AI 应用生成器",
+  "how": [
+   "注册 base44.dev",
+   "描述想要的 App",
+   "在线生成并发布"
+  ],
+  "fits": "写代码、全栈",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:emergent": {
+  "what": "生成 Web 与原生 iOS/Android 的 AI 构建器",
+  "how": [
+   "注册 emergent.sh",
+   "描述想要的 App",
+   "生成并预览"
+  ],
+  "fits": "写代码、移动",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:openhands": {
+  "what": "开源自主编码 agent（可自托管）",
+  "how": [
+   "装 OpenHands 或用云版",
+   "连仓库",
+   "派任务自动完成"
+  ],
+  "fits": "写代码",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:goose": {
+  "what": "本地开源 AI agent（桌面/CLI）",
+  "how": [
+   "下载 block 的 Goose",
+   "配置模型",
+   "本地派任务"
+  ],
+  "fits": "写代码、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:dyad": {
+  "what": "本地开源 AI 应用生成器（macOS/Windows）",
+  "how": [
+   "下载 dyad.build",
+   "描述想要的 App",
+   "本地生成运行"
+  ],
+  "fits": "写代码、全栈",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:voyage-ai": {
+  "what": "检索用的 Embedding 与 reranking 模型",
+  "how": [
+   "注册 voyageai.com 拿 key",
+   "base_url 设 https://api.voyageai.com",
+   "模型填 embedding/rerank"
+  ],
+  "fits": "向量、检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:jina-ai": {
+  "what": "Reader/Search/Embedding/Rerank 一套",
+  "how": [
+   "注册 jina.ai 拿 key",
+   "base_url 设 https://api.jina.ai",
+   "按任务选 reader/search/embedding"
+  ],
+  "fits": "检索、向量、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:tavily": {
+  "what": "面向 agent 的搜索/抽取/爬取 API",
+  "how": [
+   "注册 tavily.com 拿 key",
+   "base_url 设 https://api.tavily.com",
+   "调 search/extract 接口"
+  ],
+  "fits": "研究、检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:brave-search-api": {
+  "what": "独立索引的网页搜索 API",
+  "how": [
+   "注册 brave.com/search/api 拿 key",
+   "按文档调 search 端点",
+   "可用 LLM Context 端点"
+  ],
+  "fits": "研究、检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:elevenlabs": {
+  "what": "AI 配音、声音克隆与语音工具",
+  "how": [
+   "注册 elevenlabs.io",
+   "拿 API key 或用网页",
+   "选 voice 生成语音"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:deepgram": {
+  "what": "语音转文字/文字转语音/语音 agent API",
+  "how": [
+   "注册 deepgram.com 拿 key",
+   "base_url 按文档设置",
+   "调 precribe/tts 端点"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:assemblyai": {
+  "what": "语音转文字与语音理解 API",
+  "how": [
+   "注册 assemblyai.com 拿 key",
+   "按文档上传音频",
+   "拿转写结果"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:algolia": {
+  "what": "托管搜索与发现 API",
+  "how": [
+   "注册 algolia.com",
+   "建 index 灌数据",
+   "前端接搜索"
+  ],
+  "fits": "检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:typesense-cloud": {
+  "what": "托管的容错搜索集群",
+  "how": [
+   "注册 typesense.io",
+   "建集群灌数据",
+   "接搜索 API"
+  ],
+  "fits": "检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:recraft": {
+  "what": "AI 位图与矢量设计生成",
+  "how": [
+   "注册 recraft.ai",
+   "输入提示词",
+   "生成/编辑设计"
+  ],
+  "fits": "图像、设计",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cartesia": {
+  "what": "实时文字转语音与语音转文字",
+  "how": [
+   "注册 cartesia.ai 拿 key",
+   "base_url 按文档设置",
+   "调 tts/stt 端点"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:runway": {
+  "what": "AI 视频与图像生成工作室",
+  "how": [
+   "注册 runwayml.com",
+   "选生成工具",
+   "输入提示词生成"
+  ],
+  "fits": "视频、图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:kling-ai": {
+  "what": "快手的 AI 视频/图像生成",
+  "how": [
+   "注册 klingai.com",
+   "输入提示词",
+   "生成视频/图像"
+  ],
+  "fits": "视频、图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:suno": {
+  "what": "AI 歌曲生成（带人声）",
+  "how": [
+   "注册 suno.com",
+   "输入歌词/描述",
+   "生成歌曲"
+  ],
+  "fits": "音乐",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:gladia": {
+  "what": "异步/实时语音转文字 API",
+  "how": [
+   "注册 gladia.io 拿 key",
+   "按文档上传或流式",
+   "拿转写结果"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:speechmatics": {
+  "what": "55+ 语言的语音转文字/文字转语音",
+  "how": [
+   "注册 speechmatics.com 拿 key",
+   "按文档调用",
+   "选语言与模型"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:rev-ai": {
+  "what": "Rev 的 Reverb 语音转文字 API",
+  "how": [
+   "注册 rev.com 拿 key",
+   "按文档上传音频",
+   "拿转写结果"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:otter-ai": {
+  "what": "AI 会议记录（实时转写）",
+  "how": [
+   "注册 otter.ai",
+   "连日历/装客户端",
+   "开会自动转写"
+  ],
+  "fits": "语音、会议",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:fireflies-ai": {
+  "what": "AI 会议助手（转写+摘要）",
+  "how": [
+   "注册 fireflies.ai",
+   "连会议工具",
+   "自动转写与摘要"
+  ],
+  "fits": "语音、会议",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:weaviate-cloud": {
+  "what": "托管 Weaviate 向量数据库",
+  "how": [
+   "注册 weaviate.io",
+   "建集群",
+   "灌向量数据检索"
+  ],
+  "fits": "向量、数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:zilliz-cloud": {
+  "what": "托管 Milvus 向量数据库",
+  "how": [
+   "注册 zilliz.com",
+   "建集群",
+   "灌向量数据检索"
+  ],
+  "fits": "向量、数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:exa": {
+  "what": "面向 AI agent 的神经搜索与内容 API",
+  "how": [
+   "注册 exa.ai 拿 key",
+   "base_url 设 https://api.exa.ai",
+   "调 search/contents"
+  ],
+  "fits": "研究、检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:serper": {
+  "what": "快速便宜的 Google SERP API",
+  "how": [
+   "注册 serper.dev 拿 key",
+   "POST https://google.serper.dev/search",
+   "传 query 拿结果"
+  ],
+  "fits": "研究、检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:serpapi": {
+  "what": "100+ 搜索引擎结果 API",
+  "how": [
+   "注册 serpapi.com 拿 key",
+   "按文档调 search 端点",
+   "选搜索引擎"
+  ],
+  "fits": "研究、检索",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:chatgpt-app": {
+  "what": "OpenAI 通用 AI 助手",
+  "how": [
+   "注册 chat.openai.com",
+   "网页/App 直接对话",
+   "免费档可用"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:claude-app": {
+  "what": "Anthropic AI 助手（对话与工作）",
+  "how": [
+   "注册 claude.ai",
+   "网页/桌面端直接对话",
+   "免费档可用"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "ffd:https://libraries.io/": {
+  "what": "libraries.io：依赖搜索与更新提醒",
+  "how": [
+   "注册 libraries.io",
+   "搜索包名看依赖关系",
+   "开启更新通知"
+  ],
+  "fits": "依赖管理",
+  "caution": "开源项目免费",
+  "confidence": "high"
+ },
+ "ffd:https://www.appsmith.com/": {
+  "what": "Appsmith：低代码搭建内部工具/后台",
+  "how": [
+   "注册 appsmith.com",
+   "连数据库/API",
+   "拖拽搭界面"
+  ],
+  "fits": "内部工具",
+  "caution": "开源可自托管",
+  "confidence": "high"
+ },
+ "freequota:gemini-app": {
+  "what": "Google Gemini 助手网页/App，免费对话",
+  "how": [
+   "打开 gemini.google.com 登录 Google 账号",
+   "直接对话或传文件",
+   "免费档可用"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:grok-app": {
+  "what": "xAI 的 Grok 助手，随 X 提供",
+  "how": [
+   "登录 X 账号在 grok.com 使用",
+   "或装 Grok App",
+   "免费档有限额"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:deepseek-chat-app": {
+  "what": "DeepSeek 免费 AI 对话应用",
+  "how": [
+   "打开 chat.deepseek.com",
+   "注册后直接对话",
+   "免费使用"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:kimi-app": {
+  "what": "Moonshot Kimi 长上下文助手与 agent",
+  "how": [
+   "打开 kimi.com 或装 App",
+   "登录账号",
+   "上传长文档或对话"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:qwen-chat-app": {
+  "what": "阿里 Qwen Chat 助手",
+  "how": [
+   "打开 tongyi.aliyun.com / qwen.ai",
+   "登录账号",
+   "对话或传文件"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:poe-app": {
+  "what": "Poe：一个 App 里用多家模型 bot",
+  "how": [
+   "注册 poe.com",
+   "选 bot 或自建",
+   "免费额度有限"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:gamma-app": {
+  "what": "Gamma：AI 生成演示/文档/网站",
+  "how": [
+   "注册 gamma.app",
+   "输入主题",
+   "生成并编辑"
+  ],
+  "fits": "演示、设计、文档",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:canva-ai-app": {
+  "what": "Canva 设计平台含 Magic Studio AI",
+  "how": [
+   "注册 canva.com",
+   "选模板或用 AI 工具",
+   "编辑导出"
+  ],
+  "fits": "设计",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:capcut-app": {
+  "what": "CapCut 视频编辑器含 AI 工具",
+  "how": [
+   "装 CapCut 或网页版",
+   "导入素材",
+   "用 AI 字幕/剪辑"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:descript-app": {
+  "what": "Descript：改文字即改音视频",
+  "how": [
+   "注册 descript.com",
+   "上传或录音视频",
+   "编辑文字稿自动改媒体"
+  ],
+  "fits": "视频、语音、写作",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:grammarly-app": {
+  "what": "Grammarly AI 写作助手",
+  "how": [
+   "注册 grammarly.com",
+   "装浏览器扩展或桌面端",
+   "写作时实时纠错"
+  ],
+  "fits": "写作",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:quillbot-app": {
+  "what": "QuillBot 改写与写作工具",
+  "how": [
+   "注册 quillbot.com",
+   "粘贴文本",
+   "选改写模式"
+  ],
+  "fits": "写作、学习",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:meta-ai-app": {
+  "what": "Meta AI 助手（嵌在 Meta 系应用）",
+  "how": [
+   "在 Facebook/Instagram/WhatsApp 内打开 Meta AI",
+   "或网页 meta.ai",
+   "对话"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:huggingchat-app": {
+  "what": "HuggingChat：Hugging Face 开源模型对话",
+  "how": [
+   "注册 huggingface.co",
+   "打开 huggingface.co/chat",
+   "选开源模型对话"
+  ],
+  "fits": "对话、写作、研究",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:heygen": {
+  "what": "HeyGen：AI 数字人视频生成",
+  "how": [
+   "注册 heygen.com",
+   "选模板或数字人",
+   "输入脚本生成"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:synthesia": {
+  "what": "Synthesia：AI 数字人培训/商务视频",
+  "how": [
+   "注册 synthesia.io",
+   "选数字人与模板",
+   "输入脚本文本"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:veed": {
+  "what": "VEED：浏览器视频编辑含 AI 字幕",
+  "how": [
+   "注册 veed.io",
+   "上传视频",
+   "用 AI 字幕/生成工具"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:kapwing": {
+  "what": "Kapwing：在线视频编辑含 AI 字幕",
+  "how": [
+   "注册 kapwing.com",
+   "上传素材",
+   "用 AI 工具剪辑"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:opus-clip": {
+  "what": "Opus Clip：长视频自动剪短视频",
+  "how": [
+   "注册 opus.pro",
+   "上传长视频",
+   "AI 生成短视频片段"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:submagic": {
+  "what": "Submagic：AI 字幕与短视频编辑",
+  "how": [
+   "注册 submagic.co",
+   "上传视频",
+   "自动生成字幕"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:captions": {
+  "what": "Captions：AI 视频编辑与字幕 App",
+  "how": [
+   "注册/装 Captions",
+   "导入视频",
+   "用 AI 编辑与字幕"
+  ],
+  "fits": "视频",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:lalal-ai": {
+  "what": "LALAL.AI：AI  stem 分离/消音",
+  "how": [
+   "注册 lalal.ai",
+   "上传音频",
+   "分离人声/伴奏"
+  ],
+  "fits": "音乐、语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:murf": {
+  "what": "Murf：AI 配音与语音 API",
+  "how": [
+   "注册 murf.ai",
+   "选声音输入文本",
+   "生成配音"
+  ],
+  "fits": "语音",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:speechify": {
+  "what": "Speechify：文字转语音阅读器",
+  "how": [
+   "注册 speechify.com",
+   "粘贴文本或导入文档",
+   "听朗读"
+  ],
+  "fits": "语音、效率",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:bing-image-creator": {
+  "what": "Bing 免费 AI 图像生成",
+  "how": [
+   "登录微软账号打开 bing.com/images/create",
+   "输入提示词",
+   "生成图像"
+  ],
+  "fits": "图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:manus": {
+  "what": "Manus：通用 AI agent 代执行任务",
+  "how": [
+   "注册 manus.im",
+   "描述任务",
+   "agent 自动完成"
+  ],
+  "fits": "agents、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:genspark": {
+  "what": "Genspark：AI agent 工作区与搜索",
+  "how": [
+   "注册 genspark.ai",
+   "提问或派任务",
+   "agent 搜索/生成"
+  ],
+  "fits": "agents、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cloudinary": {
+  "what": "Cloudinary：图片/视频管理、变换与 CDN",
+  "how": [
+   "注册 cloudinary.com",
+   "上传媒体拿 URL",
+   "用变换参数处理"
+  ],
+  "fits": "存储、图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:imagekit": {
+  "what": "ImageKit：图片/视频优化、DAM 与 CDN",
+  "how": [
+   "注册 imagekit.io",
+   "接入媒体",
+   "用 URL 参数优化分发"
+  ],
+  "fits": "存储、图像",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:uploadthing": {
+  "what": "UploadThing：TypeScript 全栈文件上传",
+  "how": [
+   "npm 装 uploadthing",
+   "配置路由",
+   "前端调用上传"
+  ],
+  "fits": "存储",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:pinecone": {
+  "what": "Pinecone：托管向量与文档搜索数据库",
+  "how": [
+   "注册 pinecone.io",
+   "建 index",
+   "灌向量数据检索"
+  ],
+  "fits": "数据库、数据、agents",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:qdrant-cloud": {
+  "what": "Qdrant Cloud：托管向量搜索数据库",
+  "how": [
+   "注册 qdrant.io",
+   "建集群",
+   "灌向量检索"
+  ],
+  "fits": "数据库、数据、agents",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cloudflare-workers": {
+  "what": "Cloudflare Workers：边缘无服务器函数",
+  "how": [
+   "登录 dash.cloudflare.com",
+   "wrangler 部署函数",
+   "免费档每日额度"
+  ],
+  "fits": "托管",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cloudflare-pages": {
+  "what": "Cloudflare Pages：静态/全栈托管（不限带宽）",
+  "how": [
+   "登录 dash.cloudflare.com",
+   "连 Git 仓库",
+   "自动构建部署"
+  ],
+  "fits": "托管",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:cloudflare-r2": {
+  "what": "Cloudflare R2：S3 兼容对象存储（零出口费）",
+  "how": [
+   "登录 dash.cloudflare.com 开通 R2",
+   "建 bucket 拿 key",
+   "用 S3 API 上传"
+  ],
+  "fits": "存储",
+  "caution": "需绑卡（免费档内）",
+  "confidence": "high"
+ },
+ "freequota:cloudflare-d1": {
+  "what": "Cloudflare D1：无服务器 SQLite 数据库",
+  "how": [
+   "登录 dash.cloudflare.com",
+   "wrangler 建库",
+   "SQL 读写"
+  ],
+  "fits": "数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:vercel": {
+  "what": "Vercel：Next.js 与现代 Web 应用前端云",
+  "how": [
+   "注册 vercel.com 连 Git",
+   "导入项目自动部署",
+   "免费 Hobby 档"
+  ],
+  "fits": "托管",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:netlify": {
+  "what": "Netlify：Web 托管与无服务器平台（额度制）",
+  "how": [
+   "注册 netlify.com 连 Git",
+   "部署站点",
+   "看额度用量"
+  ],
+  "fits": "托管",
+  "caution": "每月 300 credits",
+  "confidence": "high"
+ },
+ "freequota:render": {
+  "what": "Render：Web 服务/静态站/数据库托管",
+  "how": [
+   "注册 render.com 连 Git",
+   "建服务部署",
+   "免费档有休眠"
+  ],
+  "fits": "托管、数据库",
+  "caution": "免费实例会休眠",
+  "confidence": "high"
+ },
+ "freequota:railway": {
+  "what": "Railway：按量计费应用与数据库托管",
+  "how": [
+   "注册 railway.com",
+   "连仓库部署",
+   "免费试用额度"
+  ],
+  "fits": "托管、数据库",
+  "caution": "用完后需付费",
+  "confidence": "high"
+ },
+ "freequota:deno-deploy": {
+  "what": "Deno Deploy：JS/TS 无服务器托管",
+  "how": [
+   "注册 deno.com",
+   "deno deploy 命令",
+   "部署边缘函数"
+  ],
+  "fits": "托管",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:fly-io": {
+  "what": "Fly.io：在 microVM 上跑全栈应用",
+  "how": [
+   "注册 fly.io",
+   "fly launch 部署",
+   "免费额度有限"
+  ],
+  "fits": "托管",
+  "caution": "需绑卡验证",
+  "confidence": "high"
+ },
+ "freequota:oracle-cloud-always-free": {
+  "what": "Oracle Cloud Always Free：永久免费 VM/存储/数据库",
+  "how": [
+   "注册 oracle cloud",
+   "建 Always Free 实例",
+   "按需使用"
+  ],
+  "fits": "托管、数据库、存储",
+  "caution": "需绑卡验证；资源抢手",
+  "confidence": "high"
+ },
+ "freequota:convex": {
+  "what": "Convex：响应式 TypeScript 后端数据库",
+  "how": [
+   "注册 convex.dev",
+   "npm 装 SDK",
+   "写查询函数即响应"
+  ],
+  "fits": "数据库、托管、认证",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:appwrite-cloud": {
+  "what": "Appwrite Cloud：开源后端即服务（认证/库/存储）",
+  "how": [
+   "注册 cloud.appwrite.io",
+   "建项目",
+   "用 SDK 调认证/数据库"
+  ],
+  "fits": "数据库、认证、存储、托管",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:supabase": {
+  "what": "Supabase：Postgres 后端含认证/存储/边缘函数",
+  "how": [
+   "注册 supabase.com",
+   "建项目",
+   "用 SDK 连 Postgres"
+  ],
+  "fits": "数据库、认证、存储、托管",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:neon": {
+  "what": "Neon：无服务器 Postgres（分支/缩零）",
+  "how": [
+   "注册 neon.com",
+   "建数据库",
+   "拿连接串用"
+  ],
+  "fits": "数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:turso": {
+  "what": "Turso：SQLite 兼容边缘数据库（云同步）",
+  "how": [
+   "注册 turso.io",
+   "建数据库",
+   "用 libSQL 客户端连"
+  ],
+  "fits": "数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:upstash": {
+  "what": "Upstash：HTTP 无服务器 Redis（含 QStash/Vector）",
+  "how": [
+   "注册 upstash.com",
+   "建库拿 REST URL",
+   "用 HTTP 调用"
+  ],
+  "fits": "数据库、队列",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:mongodb-atlas": {
+  "what": "MongoDB Atlas：托管 MongoDB 集群",
+  "how": [
+   "注册 mongodb.com/atlas",
+   "建集群",
+   "拿连接串用"
+  ],
+  "fits": "数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:firebase": {
+  "what": "Firebase：Google 应用后端（库/认证/托管/消息）",
+  "how": [
+   "注册 firebase.google.com",
+   "建项目",
+   "用 SDK 接各服务"
+  ],
+  "fits": "数据库、认证、托管、存储",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:resend": {
+  "what": "Resend：开发者向事务/营销邮件 API",
+  "how": [
+   "注册 resend.com",
+   "配发信域名",
+   "用 SDK 发信"
+  ],
+  "fits": "邮件、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:brevo": {
+  "what": "Brevo：邮件营销、事务邮件与 CRM",
+  "how": [
+   "注册 brevo.com",
+   "验证发信域名",
+   "建活动发送"
+  ],
+  "fits": "邮件、营销、自动化、支持",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:posthog": {
+  "what": "PostHog：产品分析、会话回放、flags 与实验",
+  "how": [
+   "注册 posthog.com",
+   "接 SDK 埋点",
+   "看面板"
+  ],
+  "fits": "分析、数据、测试",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:sentry": {
+  "what": "Sentry：错误监控、追踪、回放与日志",
+  "how": [
+   "注册 sentry.io",
+   "接 SDK",
+   "看错误面板"
+  ],
+  "fits": "监控",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:github-actions": {
+  "what": "GitHub Actions：GitHub 内置 CI/CD",
+  "how": [
+   "仓库加 .github/workflows",
+   "推送触发",
+   "看 Actions 日志"
+  ],
+  "fits": "CI、自动化",
+  "caution": "公开仓库免费分钟数",
+  "confidence": "high"
+ },
+ "freequota:gitlab-ci": {
+  "what": "GitLab CI：GitLab 平台 CI/CD 流水线",
+  "how": [
+   "仓库加 .gitlab-ci.yml",
+   "推送触发",
+   "看流水线"
+  ],
+  "fits": "CI、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:clerk": {
+  "what": "Clerk：即插即用认证与用户管理 UI",
+  "how": [
+   "注册 clerk.com",
+   "建应用",
+   "前端接组件"
+  ],
+  "fits": "认证、安全",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:auth0": {
+  "what": "Auth0：客户身份与访问管理平台",
+  "how": [
+   "注册 auth0.com",
+   "建应用",
+   "接 SDK/重定向登录"
+  ],
+  "fits": "认证、安全",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:workos": {
+  "what": "WorkOS：企业级认证（AuthKit）、SSO 与目录",
+  "how": [
+   "注册 workos.com",
+   "建应用",
+   "接 AuthKit"
+  ],
+  "fits": "认证、安全",
+  "caution": "需绑卡（免费档外）",
+  "confidence": "high"
+ },
+ "freequota:amplitude": {
+  "what": "Amplitude：产品分析含会话回放与实验",
+  "how": [
+   "注册 amplitude.com",
+   "接 SDK",
+   "看报表"
+  ],
+  "fits": "分析、数据、测试",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:mixpanel": {
+  "what": "Mixpanel：产品分析、会话回放与实验",
+  "how": [
+   "注册 mixpanel.com",
+   "接 SDK",
+   "看漏斗"
+  ],
+  "fits": "分析、数据",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:umami-cloud": {
+  "what": "Umami Cloud：隐私优先无 cookie 网站分析",
+  "how": [
+   "注册 umami.so",
+   "加追踪脚本",
+   "看报表"
+  ],
+  "fits": "分析",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:ably": {
+  "what": "Ably：实时 pub/sub、聊天与同步平台",
+  "how": [
+   "注册 ably.com",
+   "建 app 拿 key",
+   "用 SDK 订阅发布"
+  ],
+  "fits": "实时、支持、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:pusher": {
+  "what": "Pusher Channels：托管实时 WebSocket 通道",
+  "how": [
+   "注册 pusher.com",
+   "建 channel",
+   "前端接 SDK"
+  ],
+  "fits": "实时、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:circleci": {
+  "what": "CircleCI：额度制 CI/CD 流水线",
+  "how": [
+   "注册 circleci.com",
+   "连仓库",
+   "写 config 跑流水线"
+  ],
+  "fits": "CI、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:contentful": {
+  "what": "Contentful：API 优先无头 CMS",
+  "how": [
+   "注册 contentful.com",
+   "建空间与模型",
+   "用 API 取内容"
+  ],
+  "fits": "CMS、数据",
+  "caution": "免费 1 空间",
+  "confidence": "high"
+ },
+ "freequota:hygraph": {
+  "what": "Hygraph：GraphQL 原生无头 CMS",
+  "how": [
+   "注册 hygraph.com",
+   "建项目与模型",
+   "用 GraphQL 取内容"
+  ],
+  "fits": "CMS、数据",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:sanity": {
+  "what": "Sanity：实时内容数据库的无头 CMS",
+  "how": [
+   "注册 sanity.io",
+   "建项目",
+   "用 Studio/ API 管理内容"
+  ],
+  "fits": "CMS、数据",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:storyblok": {
+  "what": "Storyblok：带可视化编辑的无头 CMS",
+  "how": [
+   "注册 storyblok.com",
+   "建空间与组件",
+   "用 API 取内容"
+  ],
+  "fits": "CMS、设计、数据",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:aiven": {
+  "what": "Aiven：托管开源数据库与流处理",
+  "how": [
+   "注册 aiven.io",
+   "建服务实例",
+   "拿连接串用"
+  ],
+  "fits": "数据库、队列、分析",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:figma": {
+  "what": "Figma：协作界面设计",
+  "how": [
+   "注册 figma.com",
+   "建文件",
+   "协作设计（免费档有限文件数）"
+  ],
+  "fits": "设计、效率",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:penpot-cloud": {
+  "what": "Penpot Cloud：开源设计与原型",
+  "how": [
+   "注册 penpot.cloud 或自托管",
+   "建项目",
+   "设计原型"
+  ],
+  "fits": "设计、效率",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:airtable": {
+  "what": "Airtable：表格数据库应用",
+  "how": [
+   "注册 airtable.com",
+   "建 base",
+   "加表与视图"
+  ],
+  "fits": "文档、数据、效率、数据库",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:baserow-cloud": {
+  "what": "Baserow Cloud：开源无代码数据库",
+  "how": [
+   "注册 baserow.io",
+   "建表",
+   "协作编辑"
+  ],
+  "fits": "数据库、文档、数据",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:mailchimp": {
+  "what": "Mailchimp：小企业邮件营销",
+  "how": [
+   "注册 mailchimp.com",
+   "导入联系人",
+   "建活动发送"
+  ],
+  "fits": "邮件、营销、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:mailerlite": {
+  "what": "MailerLite：邮件营销活动与自动化",
+  "how": [
+   "注册 mailerlite.com",
+   "建活动",
+   "设置自动化"
+  ],
+  "fits": "邮件、营销、自动化",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:bugsnag": {
+  "what": "Bugsnag：应用错误与性能监控",
+  "how": [
+   "注册 bugsnag.com",
+   "接 SDK",
+   "看错误面板"
+  ],
+  "fits": "监控",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:honeybadger": {
+  "what": "Honeybadger：错误追踪、日志、可用性与状态页",
+  "how": [
+   "注册 honeybadger.io",
+   "接 SDK",
+   "配告警与状态页"
+  ],
+  "fits": "监控、调度",
+  "caution": null,
+  "confidence": "high"
+ },
+ "freequota:flagsmith": {
+  "what": "Flagsmith：功能开关与远程配置（开源）",
+  "how": [
+   "注册 flagsmith.com 或自托管",
+   "建 flag",
+   "代码接 SDK"
+  ],
+  "fits": "测试、分析",
+  "caution": null,
+  "confidence": "high"
+ }
+}
