@@ -249,7 +249,8 @@ def build_freequota(rows, seen_urls, seen_keys, today, glossary):
     try:
         data = json.load(open(os.path.join(DATA, 'fq_services.json')))
     except Exception:
-        rows.append({'src': 'FreeQuota', 'title': '源暂不可用', 'url': 'https://github.com/Alain314159/freequota',
+        rows.append({'src': 'FreeQuota', 'title': '源暂不可用', 'title_en': 'Source temporarily unavailable',
+                     'url': 'https://github.com/Alain314159/freequota',
                      'cat': '待确认', 'reason': '抓取或解析失败', 'deadline': '未知', 'status': '待确认',
                      'gloss': None})
         return
@@ -324,7 +325,8 @@ def build_byok(rows, seen_urls, seen_keys, today, glossary):
     try:
         s = open(os.path.join(DATA, 'byok.md'), encoding='utf-8', errors='replace').read()
     except Exception:
-        rows.append({'src': 'BYOK Models', 'title': '源暂不可用', 'url': 'https://github.com/velo4705/awesome-free-byok-models',
+        rows.append({'src': 'BYOK Models', 'title': '源暂不可用', 'title_en': 'Source temporarily unavailable',
+                     'url': 'https://github.com/velo4705/awesome-free-byok-models',
                      'cat': '待确认', 'reason': '抓取或解析失败', 'deadline': '未知', 'status': '待确认', 'gloss': None})
         return
     secs = [(m.start(), m.group(1).strip()) for m in re.finditer(r'^## (.+)$', s, flags=re.M)]
@@ -445,6 +447,12 @@ def en_note(r):
     return q if len(q) <= 100 else q[:99].rstrip() + '…'
 
 
+def en_title(r):
+    """英文页显示的条目标题：兜底行自带 title_en（中文标题会触发 en 页 CJK 断言），
+    正常条目源数据本就是英文，直接用 title。"""
+    return r.get('title_en') or r['title']
+
+
 CAT_EN = {'确定免费': 'free', '限时试用': 'trial', '待确认': 'pending'}
 
 
@@ -459,13 +467,14 @@ def en_full_list_html(by_src, src_order):
         rows_html = []
         for r in items:
             note = en_note(r)
+            title = en_title(r)
             card = '1' if r.get('card') else '0'
             exp = '1' if r.get('expires') else '0'
-            search = esc(f"{r['title']} {note} {src}".lower())
+            search = esc(f"{title} {note} {src}".lower())
             rows_html.append(
                 f'<div class="item" data-search="{search}" data-cat="{CAT_EN.get(r["cat"], "pending")}"'
                 f' data-card="{card}" data-exp="{exp}">'
-                f'<a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a> '
+                f'<a href="{esc(r["url"])}" rel="noopener">{esc(title)}</a> '
                 f'<span class="src">{esc(src)}</span> <span class="note">{esc(note)}</span></div>')
         rows_joined = '\n'.join(rows_html)
         groups.append(
@@ -513,7 +522,7 @@ def build_en_doc(pool, by_src, src_order, n_free, date_iso):
     list_html = en_full_list_html(by_src, src_order)
     items = []
     for r in pool:
-        items.append(f'      <li><a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a>'
+        items.append(f'      <li><a href="{esc(r["url"])}" rel="noopener">{esc(en_title(r))}</a>'
                      f'<span class="src">{esc(r["src"])}</span><br>'
                      f'<span class="note">{esc(en_note(r))}</span></li>')
     items_html = '\n'.join(items) if items else '      <li>No highlights today.</li>'
@@ -661,7 +670,9 @@ def collect_rows(now):
                   if str(m.get('pricing', {}).get('prompt')) == '0'
                   and str(m.get('pricing', {}).get('completion')) == '0']
         if not models:
-            rows.append({'src': 'OpenRouter', 'title': '源暂不可用（无免费模型数据）', 'url': 'https://openrouter.ai/models',
+            rows.append({'src': 'OpenRouter', 'title': '源暂不可用（无免费模型数据）',
+                         'title_en': 'Source temporarily unavailable (no free model data)',
+                         'url': 'https://openrouter.ai/models',
                          'cat': '待确认', 'reason': '抓取成功但未解析出免费模型', 'deadline': '未知', 'status': '待确认', 'gloss': None})
         else:
             for m in models:
@@ -678,14 +689,17 @@ def collect_rows(now):
                              'verified': '', 'use_cases': '对话、写代码', 'use_list': ['对话', '写代码'],
                              'gloss': g, 'gloss_key': _resolve_key, 'quota': '', 'category': 'llm-api'})
     except Exception:
-        rows.append({'src': 'OpenRouter', 'title': '源暂不可用', 'url': 'https://openrouter.ai/models',
+        rows.append({'src': 'OpenRouter', 'title': '源暂不可用', 'title_en': 'Source temporarily unavailable',
+                     'url': 'https://openrouter.ai/models',
                      'cat': '待确认', 'reason': '抓取或解析失败', 'deadline': '未知', 'status': '待确认', 'gloss': None})
 
     # ---- free-for.dev ----
     try:
         flat = json.load(open(os.path.join(DATA, 'ffd_flat.json')))
         if not flat:
-            rows.append({'src': 'Free for Dev', 'title': '源暂不可用（无条目）', 'url': 'https://free-for.dev/',
+            rows.append({'src': 'Free for Dev', 'title': '源暂不可用（无条目）',
+                         'title_en': 'Source temporarily unavailable (no entries)',
+                         'url': 'https://free-for.dev/',
                          'cat': '待确认', 'reason': '解析后无条目', 'deadline': '未知', 'status': '待确认', 'gloss': None})
         else:
             def score(e):
@@ -762,7 +776,8 @@ def collect_rows(now):
                              'gloss_key': _resolve_key,
                              'quota': e['desc'][:120], 'category': None})
     except Exception:
-        rows.append({'src': 'Free for Dev', 'title': '源暂不可用', 'url': 'https://free-for.dev/',
+        rows.append({'src': 'Free for Dev', 'title': '源暂不可用', 'title_en': 'Source temporarily unavailable',
+                     'url': 'https://free-for.dev/',
                      'cat': '待确认', 'reason': '抓取或解析失败', 'deadline': '未知', 'status': '待确认', 'gloss': None})
 
     build_freequota(rows, seen_urls, seen_keys, today, glossary)
