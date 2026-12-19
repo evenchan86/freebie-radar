@@ -394,13 +394,147 @@ def build_byok(rows, seen_urls, seen_keys, today, glossary):
     print(f'BYOK: added={added}, dup-skipped={skipped_dup}')
 
 
+# ---------------------------------------------------------------- 英文落地页 & 亮点选取
+
+DISCLAIMER_ZH = '信息以各官方页面为准，领取前请自行核实。'
+DISCLAIMER_EN = 'Info is subject to each official page. Verify before claiming.'
+
+# 源级一句话说明：条目标题/额度本就是英文，仅在条目自带说明缺失时兜底
+SRC_BLURB_ZH = {
+    'OpenRouter': 'OpenRouter 免费档模型',
+    'Free for Dev': 'free-for.dev 收录的免费额度',
+    'FreeQuota': 'FreeQuota 追踪的免费额度',
+    'BYOK Models': 'BYOK 免费模型渠道',
+}
+SRC_BLURB_EN = {
+    'OpenRouter': 'free-tier LLM on OpenRouter ($0 prompt/completion pricing)',
+    'Free for Dev': 'free tier listed on free-for.dev',
+    'FreeQuota': 'free tier tracked by FreeQuota',
+    'BYOK Models': 'free BYOK model channel',
+}
+
+
+def hl_score(r):
+    """亮点评分：有英文额度说明、真实截止时间、近期复核的加分；不确定/源不可用的排除。"""
+    s = 0
+    if r.get('quota'):
+        s += 2
+    if r.get('deadline') not in ('', '未知', '循环额度'):
+        s += 1
+    if r.get('verified'):
+        s += 1
+    if r.get('cat') == '待确认' or str(r.get('title', '')).startswith('源暂不可用'):
+        s -= 10
+    return s
+
+
+def pick_highlights(by_src, src_order, per_src):
+    """每源按亮点评分取至多 per_src 条（stable sort，同数据输出确定）。"""
+    pool = []
+    for src in src_order:
+        items = sorted(by_src.get(src, []), key=hl_score, reverse=True)
+        pool.extend(items[:per_src])
+    return pool
+
+
+def en_note(r):
+    """亮点的简短英文说明：优先条目自带的英文额度文本，缺失时用源级说明兜底。"""
+    q = re.sub(r'^[-–—*\s]+', '', (r.get('quota') or '').strip())  # 去掉源数据 desc 自带的列表符号
+    if not q:
+        return SRC_BLURB_EN.get(r.get('src'), 'free tier')
+    return q if len(q) <= 100 else q[:99].rstrip() + '…'
+
+
+def build_en_doc(pool, by_src, src_order, n_free, date_iso):
+    """英文落地页：英文介绍日报、列当日少量亮点（名称本就是英文，配一句短英文说明），
+    链接回完整中文日报。不翻译全量中文说明。自包含、无外部依赖、仅浅色主题。"""
+    total = sum(len(v) for v in by_src.values())
+    counts = ' · '.join(f'{esc(s)}: {len(by_src[s])}' for s in src_order)
+    items = []
+    for r in pool:
+        items.append(f'      <li><a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a>'
+                     f'<span class="src">{esc(r["src"])}</span><br>'
+                     f'<span class="note">{esc(en_note(r))}</span></li>')
+    items_html = '\n'.join(items) if items else '      <li>No highlights today.</li>'
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freebie Radar — Daily Free Developer Perks</title>
+<style>
+  :root {{ color-scheme: light; }}
+  * {{ box-sizing: border-box; }}
+  body {{ margin: 0; background: #f6f7f9; color: #1f2329; line-height: 1.6;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+                      Arial, "PingFang SC", "Hiragino Sans GB", sans-serif; }}
+  .wrap {{ max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }}
+  header {{ background: #2b2f36; color: #f5f6f7; border-radius: 12px; padding: 24px 28px;
+            margin-bottom: 16px; display: flex; justify-content: space-between;
+            align-items: flex-start; gap: 12px; }}
+  header h1 {{ margin: 0 0 4px; font-size: 1.4rem; font-weight: 600; }}
+  header .meta {{ font-size: 0.8125rem; color: #c3c9d1; }}
+  .lang-link {{ flex: none; padding: 6px 14px; border-radius: 8px; font-size: 0.8125rem;
+                font-weight: 500; white-space: nowrap; text-decoration: none; color: #f5f6f7;
+                border: 1px solid #f5f6f7; }}
+  .lang-link:hover {{ opacity: .88; }}
+  section {{ background: #fff; border: 1px solid #e5e8eb; border-radius: 12px;
+             padding: 20px 24px; margin-bottom: 16px; }}
+  section h2 {{ margin: 0 0 10px; font-size: 1.05rem; font-weight: 600; }}
+  section p {{ margin: 0 0 10px; font-size: 0.9rem; }}
+  section p:last-child {{ margin-bottom: 0; }}
+  ul {{ margin: 0 0 10px; padding-left: 20px; }}
+  li {{ margin-bottom: 10px; font-size: 0.9rem; }}
+  li:last-child {{ margin-bottom: 0; }}
+  .src {{ display: inline-block; margin-left: 6px; padding: 0 8px; border-radius: 999px;
+          background: #eef1f4; color: #57606a; font-size: 0.72rem; }}
+  .note {{ color: #57606a; font-size: 0.82rem; }}
+  a {{ color: #0b62d0; }}
+  .disclaimer {{ font-size: 0.78rem; color: #6b7280; margin: 0 0 8px; }}
+  footer {{ font-size: 0.78rem; color: #6b7280; text-align: center; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Freebie Radar</h1>
+      <div class="meta">{esc(date_iso)} · {total} entries today · {counts}</div>
+    </div>
+    <a class="lang-link" href="index.html" hreflang="zh-CN" lang="zh-CN">中文日报</a>
+  </header>
+  <section>
+    <h2>What is this?</h2>
+    <p>Freebie Radar is a daily, auto-generated digest of free developer perks: zero-cost LLM API
+    models, cloud credits, hosting, databases, and AI tools. Every morning a GitHub Actions job
+    refreshes four public sources — OpenRouter, Free for Dev, FreeQuota, and BYOK Models — and
+    republishes the page.</p>
+    <p>Today's issue lists <b>{total}</b> entries ({n_free} confirmed free; the rest are
+    time-limited trials or pending verification). The full digest is in Chinese — each entry
+    carries what-it-is / how-to-claim / why-it-matters notes, with search and filters.
+    <a href="index.html">Open the full Chinese digest</a>.</p>
+  </section>
+  <section>
+    <h2>Today's highlights</h2>
+    <ul>
+{items_html}
+    </ul>
+    <p class="note">Names are quoted from the source data (English); the one-line notes are ours.
+    Per-entry Chinese descriptions live on the main page.</p>
+  </section>
+  <p class="disclaimer">{DISCLAIMER_ZH} · {DISCLAIMER_EN}</p>
+  <footer>Generated by <a href="https://github.com/evenchan86/freebie-radar">freebie-radar</a> ·
+  refreshed daily · <a href="index.html">中文完整日报</a></footer>
+</div>
+</body>
+</html>'''
+
+
 # ---------------------------------------------------------------- main
 
-def build():
-    now = datetime.datetime.now()
+def collect_rows(now):
+    """构建条目列表与统计。build() 与 make_tweet_draft.py 共用，保证草稿总数与页面严格一致。"""
     today = now.date()
-    date_str = now.strftime('%Y年%m月%d日')
-    fetch_time = now.strftime('%Y-%m-%d %H:%M')
     glossary = load_glossary()
 
     rows = []
@@ -551,6 +685,15 @@ def build():
         print(f'WARNING: data-use empty={empty_use}, tags-not-in-dropdown={stray}')
     else:
         print(f'data-use OK: 0 empty, 0 stray (all {len(opt_set)} dropdown options cover every tag)')
+
+    return rows, by_src, src_order, n_free, n_trial, n_pending, n_covered
+
+
+def build():
+    now = datetime.datetime.now()
+    date_str = now.strftime('%Y年%m月%d日')
+    fetch_time = now.strftime('%Y-%m-%d %H:%M')
+    rows, by_src, src_order, n_free, n_trial, n_pending, n_covered = collect_rows(now)
 
     # ---- HTML ----
     def flags_html(r):
@@ -798,9 +941,19 @@ def build():
                 border: 1px solid var(--header-text); }}
   .theme-btn:hover {{ opacity: .88; }}
   .theme-btn:focus-visible {{ outline: 2px solid var(--link); outline-offset: 2px; }}
+  /* 语言切换链接：与 theme-btn 同排同样式，仿页头反色 */
+  .head-actions {{ display: flex; align-items: center; gap: var(--sp-2); flex: none; }}
+  .lang-link {{ flex: none; padding: 6px 14px; border-radius: 8px; cursor: pointer;
+                font-size: 0.8125rem; font-weight: 500; white-space: nowrap; text-decoration: none;
+                background: transparent; color: var(--header-text);
+                border: 1px solid var(--header-text); }}
+  .lang-link:hover {{ opacity: .88; }}
+  .lang-link:focus-visible {{ outline: 2px solid var(--link); outline-offset: 2px; }}
 
   .notice {{ background: var(--note-bg); border: 1px solid var(--note-border); color: var(--note-fg);
              border-radius: 8px; padding: var(--sp-2) var(--sp-3); font-size: 0.75rem; margin-bottom: var(--sp-3); }}
+  /* 双语免责声明：次级颜色小字号，不喧宾夺主（对 --note-bg 对比度约 4.8:1 / 5.1:1，过 WCAG AA） */
+  .notice-sub {{ display: block; margin-top: 2px; color: var(--text-3); font-size: 0.6875rem; }}
 
   .stats {{ display: flex; gap: var(--sp-2); margin-bottom: var(--sp-3); flex-wrap: wrap; }}
   .stat {{ background: var(--surface); border: 1px solid var(--border-soft); border-radius: 8px;
@@ -897,10 +1050,14 @@ def build():
         <h1>福利雷达日报 · {esc(date_str)}</h1>
         <div class="meta">抓取时间：{esc(fetch_time)}（Asia/Shanghai） · 数据源：OpenRouter、Free for Dev、FreeQuota、BYOK Models</div>
       </div>
-      <button id="themeBtn" class="theme-btn" type="button" onclick="toggleTheme()" aria-label="切换深色或浅色模式">切换深色</button>
+      <div class="head-actions">
+        <a class="lang-link" href="en.html" hreflang="en" lang="en">English</a>
+        <button id="themeBtn" class="theme-btn" type="button" onclick="toggleTheme()" aria-label="切换深色或浅色模式">切换深色</button>
+      </div>
     </div>
   </header>
-  <div class="notice">本页只读汇总，不代领、不下单、不登录任何账号。不确定项已排除或标「待确认」。</div>
+  <div class="notice">本页只读汇总，不代领、不下单、不登录任何账号。不确定项已排除或标「待确认」。
+    <span class="notice-sub">{DISCLAIMER_ZH} · {DISCLAIMER_EN}</span></div>
   <div class="stats">
     <div class="stat"><b>{len(rows)}</b>条目总数</div>
     <div class="stat"><b>{n_free}</b>确定免费</div>
@@ -1053,8 +1210,14 @@ backTopTick();
         os.makedirs(os.path.dirname(FALLBACK), exist_ok=True)
         open(FALLBACK, 'w', encoding='utf-8').write(html_doc)
         print(f'also wrote {FALLBACK}')
+    pool = pick_highlights(by_src, src_order, 2)
+    en_path = os.path.join(os.path.dirname(OUT) or '.', 'en.html')
+    en_doc = build_en_doc(pool, by_src, src_order, n_free, now.strftime('%Y-%m-%d'))
+    assert not re.search(r'<script\s+src=|<link\s+href=', en_doc), 'external dependency in en.html'
+    open(en_path, 'w', encoding='utf-8').write(en_doc)
     print(f'wrote {OUT}: {len(rows)} rows (free={n_free}, trial={n_trial}, pending={n_pending}, '
           f'covered={n_covered}/{len(rows)}={coverage_pct}%) by_src={ {k: len(v) for k, v in by_src.items()} }')
+    print(f'wrote {en_path}: English landing page with {len(pool)} highlights')
 
 
 if __name__ == '__main__':

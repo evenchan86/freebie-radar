@@ -27,6 +27,11 @@ jobs:
           WL_DATA: ${{ github.workspace }}/build
           WL_OUT: ${{ github.workspace }}/index.html
           WL_FALLBACK: ''
+      - name: Make tweet draft
+        run: python3 scripts/make_tweet_draft.py
+        env:
+          WL_DATA: ${{ github.workspace }}/build
+          WL_OUT: ${{ github.workspace }}/index.html
       - name: Publish to gh-pages
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,9 +39,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp index.html /tmp/wl-index.html
+          cp en.html /tmp/wl-en.html
+          cp tweet-draft.md /tmp/wl-tweet.md
           git checkout --orphan gh-pages-tmp
           git rm -rf --quiet . || true
           cp /tmp/wl-index.html index.html
-          git add -f index.html
+          cp /tmp/wl-en.html en.html
+          cp /tmp/wl-tweet.md tweet-draft.md
+          git add -f index.html en.html tweet-draft.md
           git commit -q -m "Daily digest $(date -u +%Y-%m-%d)"
           git push -f origin HEAD:gh-pages
