@@ -445,11 +445,72 @@ def en_note(r):
     return q if len(q) <= 100 else q[:99].rstrip() + '…'
 
 
+CAT_EN = {'确定免费': 'free', '限时试用': 'trial', '待确认': 'pending'}
+
+
+def en_full_list_html(by_src, src_order):
+    """英文页完整列表：与中文页同一交互模式（data-* 属性 + applyFilters），
+    但只用源数据自带的英文字段：名称、官方链接、来源标签、英文一行备注（en_note）。
+    不自加中文备注，也不放中文用途标签。"""
+    total = sum(len(v) for v in by_src.values())
+    groups = []
+    for src in src_order:
+        items = by_src[src]
+        rows_html = []
+        for r in items:
+            note = en_note(r)
+            card = '1' if r.get('card') else '0'
+            exp = '1' if r.get('expires') else '0'
+            search = esc(f"{r['title']} {note} {src}".lower())
+            rows_html.append(
+                f'<div class="item" data-search="{search}" data-cat="{CAT_EN.get(r["cat"], "pending")}"'
+                f' data-card="{card}" data-exp="{exp}">'
+                f'<a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a> '
+                f'<span class="src">{esc(src)}</span> <span class="note">{esc(note)}</span></div>')
+        rows_joined = '\n'.join(rows_html)
+        groups.append(
+            f'<details class="group" open id="group-{esc(src)}" data-group="{esc(src)}">'
+            f'<summary>{esc(src)} <span class="g-count">{len(items)} entries</span></summary>'
+            f'<div class="g-items">{rows_joined}</div></details>')
+    groups_joined = chr(10).join(groups)
+    return f'''  <section id="full-list">
+    <h2>Full list — all {total} entries</h2>
+    <p>Every entry from today's four sources: English name, official link, source tag,
+    and a one-line note taken from the source data. Search or filter to narrow the list.</p>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search name, note, or source…" oninput="applyFilters()">
+      <select id="fCat" onchange="applyFilters()">
+        <option value="">Status: all</option>
+        <option value="free">Free</option>
+        <option value="trial">Time-limited trial</option>
+        <option value="pending">Pending verification</option>
+      </select>
+      <select id="fCard" onchange="applyFilters()">
+        <option value="">Card: all</option>
+        <option value="0">No credit card</option>
+        <option value="1">Card required</option>
+      </select>
+      <select id="fExp" onchange="applyFilters()">
+        <option value="">Expiry: all</option>
+        <option value="0">No expiry / recurring</option>
+        <option value="1">Has expiry</option>
+      </select>
+      <button type="button" onclick="toggleAll(true)">Expand all</button>
+      <button type="button" onclick="toggleAll(false)">Collapse all</button>
+    </div>
+    <div id="groups">
+{groups_joined}
+    </div>
+    <div id="empty" class="empty-note" style="display:none">No matching entries.</div>
+  </section>'''
+
+
 def build_en_doc(pool, by_src, src_order, n_free, date_iso):
-    """英文落地页：英文介绍日报、列当日少量亮点（名称本就是英文，配一句短英文说明），
-    链接回完整中文日报。不翻译全量中文说明。自包含、无外部依赖、仅浅色主题。"""
+    """英文页：英文介绍 + 当日亮点 + 完整列表（只用源数据英文字段，复用中文页的
+    搜索/筛选交互模式）。不机翻中文备注。自包含、无外部依赖、仅浅色主题。"""
     total = sum(len(v) for v in by_src.values())
     counts = ' · '.join(f'{esc(s)}: {len(by_src[s])}' for s in src_order)
+    list_html = en_full_list_html(by_src, src_order)
     items = []
     for r in pool:
         items.append(f'      <li><a href="{esc(r["url"])}" rel="noopener">{esc(r["title"])}</a>'
@@ -490,6 +551,26 @@ def build_en_doc(pool, by_src, src_order, n_free, date_iso):
           background: #eef1f4; color: #57606a; font-size: 0.72rem; }}
   .note {{ color: #57606a; font-size: 0.82rem; }}
   a {{ color: #0b62d0; }}
+  /* 完整列表：与中文页同一交互模式（toolbar + data-* + applyFilters），仅英文文案 */
+  .toolbar {{ display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 12px 0 16px; }}
+  .toolbar input[type=search] {{ flex: 1; min-width: 200px; padding: 8px 12px;
+    border: 1px solid #d8dce2; border-radius: 8px; font-size: 0.875rem;
+    background: #fff; color: #1f2329; }}
+  .toolbar select, .toolbar button {{ padding: 8px 10px; border: 1px solid #d8dce2;
+    background: #fff; color: #1f2329; border-radius: 8px; cursor: pointer;
+    font-size: 0.8125rem; }}
+  .group {{ border: 1px solid #e5e8eb; border-radius: 10px; margin-bottom: 12px;
+    background: #fff; overflow: hidden; }}
+  .group summary {{ display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+    cursor: pointer; list-style: none; user-select: none; font-weight: 600; font-size: 0.95rem; }}
+  .group summary::-webkit-details-marker {{ display: none; }}
+  .g-count {{ color: #6b7280; font-size: 0.75rem; font-weight: 400; }}
+  .g-items {{ border-top: 1px solid #e8eaee; }}
+  .item {{ padding: 8px 16px; border-bottom: 1px solid #e8eaee; font-size: 0.875rem;
+    overflow-wrap: anywhere; }}
+  .item:last-child {{ border-bottom: none; }}
+  .hidden {{ display: none !important; }}
+  .empty-note {{ font-size: 0.875rem; color: #57606a; }}
   .disclaimer {{ font-size: 0.78rem; color: #6b7280; margin: 0 0 8px; }}
   footer {{ font-size: 0.78rem; color: #6b7280; text-align: center; }}
 </style>
@@ -510,9 +591,11 @@ def build_en_doc(pool, by_src, src_order, n_free, date_iso):
     refreshes four public sources — OpenRouter, Free for Dev, FreeQuota, and BYOK Models — and
     republishes the page.</p>
     <p>Today's issue lists <b>{total}</b> entries ({n_free} confirmed free; the rest are
-    time-limited trials or pending verification). The full digest is in Chinese — each entry
-    carries what-it-is / how-to-claim / why-it-matters notes, with search and filters.
-    <a href="index.html">Open the full Chinese digest</a>.</p>
+    time-limited trials or pending verification). This page now includes the full list —
+    every entry with its English name, official link, source tag, and a one-line note
+    taken from the source data, with search and filters. The Chinese digest adds
+    per-entry what-it-is / how-to-claim / why-it-matters notes.
+    <a href="index.html">Open the Chinese digest</a>.</p>
   </section>
   <section>
     <h2>Today's highlights</h2>
@@ -522,10 +605,40 @@ def build_en_doc(pool, by_src, src_order, n_free, date_iso):
     <p class="note">Names are quoted from the source data (English); the one-line notes are ours.
     Per-entry Chinese descriptions live on the main page.</p>
   </section>
+{list_html}
   <p class="disclaimer">{DISCLAIMER_ZH} · {DISCLAIMER_EN}</p>
   <footer>Generated by <a href="https://github.com/evenchan86/freebie-radar">freebie-radar</a> ·
   refreshed daily · <a href="index.html">中文完整日报</a></footer>
 </div>
+<script>
+/* 与中文页 applyFilters 同一模式：data-* 属性 + hidden 类，仅筛选维度换成英文字段 */
+function applyFilters() {{
+  var q = document.getElementById('q').value.trim().toLowerCase();
+  var cat = document.getElementById('fCat').value;
+  var card = document.getElementById('fCard').value;
+  var exp = document.getElementById('fExp').value;
+  var anyVisible = false;
+  document.querySelectorAll('.group').forEach(function(g) {{
+    var visible = 0;
+    g.querySelectorAll('.item').forEach(function(it) {{
+      var hit = (!q || it.getAttribute('data-search').indexOf(q) !== -1)
+        && (!cat || it.getAttribute('data-cat') === cat)
+        && (!card || it.getAttribute('data-card') === card)
+        && (!exp || it.getAttribute('data-exp') === exp);
+      it.classList.toggle('hidden', !hit);
+      if (hit) visible++;
+    }});
+    g.classList.toggle('hidden', visible === 0);
+    if (visible > 0) {{ anyVisible = true; if (q || cat || card || exp) g.open = true; }}
+  }});
+  document.getElementById('empty').style.display = anyVisible ? 'none' : 'block';
+}}
+function toggleAll(open) {{
+  document.querySelectorAll('.group').forEach(function(g) {{
+    if (!g.classList.contains('hidden')) g.open = open;
+  }});
+}}
+</script>
 </body>
 </html>'''
 
@@ -1214,10 +1327,25 @@ backTopTick();
     en_path = os.path.join(os.path.dirname(OUT) or '.', 'en.html')
     en_doc = build_en_doc(pool, by_src, src_order, n_free, now.strftime('%Y-%m-%d'))
     assert not re.search(r'<script\s+src=|<link\s+href=', en_doc), 'external dependency in en.html'
+    # en 完整列表断言：条目数与中文页一致且 ≥500，四组齐全，搜索与筛选控件在
+    n_en_items = en_doc.count('class="item"')
+    assert n_en_items == len(rows), f'en.html items {n_en_items} != index items {len(rows)}'
+    assert n_en_items >= 500, f'en.html items too few: {n_en_items}'
+    for src in ('OpenRouter', 'Free for Dev', 'FreeQuota', 'BYOK Models'):
+        assert f'id="group-{src}"' in en_doc, f'en.html missing group {src}'
+    assert 'id="q" type="search"' in en_doc and 'id="fCat"' in en_doc, 'en.html missing search/filter controls'
+    # en 可见文案为英文：剥标签后剔除双语免责声明与中文链接文案，不得余 CJK
+    en_text = re.sub(r'<script.*?</script>', '', en_doc, flags=re.S)
+    en_text = re.sub(r'<style.*?</style>', '', en_text, flags=re.S)
+    en_text = re.sub(r'<[^>]+>', '', en_text)
+    for frag in (DISCLAIMER_ZH, '中文日报', '中文完整日报'):
+        en_text = en_text.replace(frag, '')
+    cjk = re.findall(r'[一-鿿]', en_text)
+    assert not cjk, f'en.html visible text has CJK: {cjk[:10]}'
     open(en_path, 'w', encoding='utf-8').write(en_doc)
     print(f'wrote {OUT}: {len(rows)} rows (free={n_free}, trial={n_trial}, pending={n_pending}, '
           f'covered={n_covered}/{len(rows)}={coverage_pct}%) by_src={ {k: len(v) for k, v in by_src.items()} }')
-    print(f'wrote {en_path}: English landing page with {len(pool)} highlights')
+    print(f'wrote {en_path}: English page, {n_en_items} full-list items + {len(pool)} highlights')
 
 
 if __name__ == '__main__':
