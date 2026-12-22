@@ -393,6 +393,12 @@ def build_byok(rows, seen_urls, seen_keys, today, glossary):
                      'use_list': ['对话', '写代码'], 'gloss': g, 'gloss_key': _resolve_key,
                      'quota': quota[:120], 'category': 'llm-api'})
         added += 1
+    if not added:
+        # 上游晚一天复核时条目全被日期过滤掉，源组会缺失并触发 en 页四组断言
+        rows.append({'src': 'BYOK Models', 'title': '源暂不可用', 'title_en': 'Source temporarily unavailable',
+                     'url': 'https://github.com/velo4705/awesome-free-byok-models',
+                     'cat': '待确认', 'reason': '今日无有效条目或源暂不可用', 'deadline': '未知', 'status': '待确认',
+                     'gloss': None})
     print(f'BYOK: added={added}, dup-skipped={skipped_dup}')
 
 
